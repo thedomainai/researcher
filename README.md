@@ -237,7 +237,7 @@ launchctl unload ~/Library/LaunchAgents/com.researcher.fetch-latest.plist
 ```bash
 crontab -e
 # 以下を追加:
-0 6 * * * cd /Users/yuta/workspace/projects/researcher && /usr/bin/python3 tools/fetch_latest.py >> logs/fetch.log 2>&1
+0 6 * * * cd /Volumes/hdd/macbook-air/workspace/projects/researcher && /usr/bin/python3 tools/fetch_latest.py >> logs/fetch.log 2>&1
 ```
 
 ## 対象分野（宗教学を含む）

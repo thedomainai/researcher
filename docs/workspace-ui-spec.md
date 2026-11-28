@@ -76,7 +76,7 @@
 ### 4.1 Knowledge Atlas
 
 詳細な panel 単位仕様は
-[`docs/knowledge-atlas-page-spec.md`](/Users/yuta/workspace/projects/researcher/docs/knowledge-atlas-page-spec.md)
+[`docs/knowledge-atlas-page-spec.md`](/Volumes/hdd/macbook-air/workspace/projects/researcher/docs/knowledge-atlas-page-spec.md)
 を参照。
 
 #### Hero
@@ -149,7 +149,7 @@ desktop では sticky + internal scroll にし、縦長の第2記事にならな
 ### 4.2 Article Reader
 
 詳細な panel 単位仕様は
-[`docs/article-reader-page-spec.md`](/Users/yuta/workspace/projects/researcher/docs/article-reader-page-spec.md)
+[`docs/article-reader-page-spec.md`](/Volumes/hdd/macbook-air/workspace/projects/researcher/docs/article-reader-page-spec.md)
 を参照。
 
 目的:
