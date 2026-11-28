@@ -15,7 +15,7 @@ import feedparser
 import trafilatura
 import arxiv
 
-BASE = "/Users/yuta/workspace/projects/researcher"
+BASE = "/Volumes/hdd/macbook-air/workspace/projects/researcher"
 RAW_ARTICLES = os.path.join(BASE, "raw", "articles")
 RAW_PAPERS = os.path.join(BASE, "raw", "papers")
 

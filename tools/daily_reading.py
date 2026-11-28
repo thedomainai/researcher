@@ -20,7 +20,7 @@ import random
 import sys
 from typing import Optional
 
-BASE = "/Users/yuta/workspace/projects/researcher"
+BASE = "/Volumes/hdd/macbook-air/workspace/projects/researcher"
 INDEX_PATH = os.path.join(BASE, "raw", "index.jsonl")
 STATE_PATH = os.path.join(BASE, "config", "reading_state.json")
 DAILY_DIR = os.path.join(BASE, "wiki", "daily")

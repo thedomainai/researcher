@@ -14,7 +14,7 @@ import re
 from typing import Dict, List, Set, Tuple, Optional
 from collections import defaultdict
 
-BASE = "/Users/yuta/workspace/projects/researcher"
+BASE = "/Volumes/hdd/macbook-air/workspace/projects/researcher"
 CONCEPTS_JSON = os.path.join(BASE, "wiki/_meta/concepts.json")
 GRAPH_JSON = os.path.join(BASE, "wiki/_meta/concepts-graph.json")
 WIKI_DIR = os.path.join(BASE, "wiki/concepts")

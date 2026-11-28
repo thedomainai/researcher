@@ -17,7 +17,7 @@ except ImportError:
     print("httpx が必要です: pip3 install --user httpx")
     exit(1)
 
-BASE = "/Users/yuta/workspace/projects/researcher"
+BASE = "/Volumes/hdd/macbook-air/workspace/projects/researcher"
 RAW_PAPERS = os.path.join(BASE, "raw", "papers")
 CONFIG_PATH = os.path.join(BASE, "config", "sources.yaml")
 

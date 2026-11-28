@@ -16,7 +16,7 @@ fetch_latest.py — 分野別の最新論文を継続的に取得するモジュ
   python3 tools/fetch_latest.py --dry-run              # 取得せず確認のみ
 
 cronの設定例:
-  0 6 * * * cd /Users/yuta/workspace/projects/researcher && /usr/bin/python3 tools/fetch_latest.py >> logs/fetch.log 2>&1
+  0 6 * * * cd /Volumes/hdd/macbook-air/workspace/projects/researcher && /usr/bin/python3 tools/fetch_latest.py >> logs/fetch.log 2>&1
 """
 
 import argparse

@@ -22,7 +22,7 @@ import sys
 import time
 import httpx
 
-BASE = "/Users/yuta/workspace/projects/researcher"
+BASE = "/Volumes/hdd/macbook-air/workspace/projects/researcher"
 WIKI_META = os.path.join(BASE, "wiki", "_meta")
 WIKI_CONCEPTS = os.path.join(BASE, "wiki", "concepts")
 CONCEPTS_PATH = os.path.join(WIKI_META, "concepts.json")

@@ -10,7 +10,7 @@ import time
 import hashlib
 import httpx
 
-BASE = "/Users/yuta/workspace/projects/researcher"
+BASE = "/Volumes/hdd/macbook-air/workspace/projects/researcher"
 RAW_PAPERS = os.path.join(BASE, "raw", "papers")
 OA_BASE = "https://api.openalex.org/works"
 POLITE_EMAIL = "researcher-bot@example.com"  # polite pool

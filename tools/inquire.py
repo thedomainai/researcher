@@ -15,7 +15,7 @@ import os
 import re
 import sys
 
-BASE = "/Users/yuta/workspace/projects/researcher"
+BASE = "/Volumes/hdd/macbook-air/workspace/projects/researcher"
 WIKI_META = os.path.join(BASE, "wiki", "_meta")
 WIKI_CONCEPTS = os.path.join(BASE, "wiki", "concepts")
 WIKI_INQUIRIES = os.path.join(BASE, "wiki", "inquiries")

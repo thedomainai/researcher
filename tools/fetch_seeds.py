@@ -3,7 +3,7 @@
 import httpx, os, re, time
 
 OA = "https://api.openalex.org/works"
-RAW = "/Users/yuta/workspace/projects/researcher/raw/papers"
+RAW = "/Volumes/hdd/macbook-air/workspace/projects/researcher/raw/papers"
 ML = "researcher@example.com"
 
 def slug(t):

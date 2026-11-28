@@ -36,7 +36,7 @@ import shutil
 from typing import List, Dict, Set, Tuple, Optional
 from collections import defaultdict
 
-BASE = "/Users/yuta/workspace/projects/researcher"
+BASE = "/Volumes/hdd/macbook-air/workspace/projects/researcher"
 CONCEPTS_PATH = f"{BASE}/wiki/_meta/concepts.json"
 BACKUP_PATH = f"{CONCEPTS_PATH}.backup"
 

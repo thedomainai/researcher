@@ -9,12 +9,12 @@
     <key>ProgramArguments</key>
     <array>
         <string>/usr/bin/python3</string>
-        <string>/Users/yuta/workspace/projects/researcher/tools/fetch_anthropic_research.py</string>
+        <string>/Volumes/hdd/macbook-air/workspace/projects/researcher/tools/fetch_anthropic_research.py</string>
         <string>--notify</string>
     </array>
 
     <key>WorkingDirectory</key>
-    <string>/Users/yuta/workspace/projects/researcher</string>
+    <string>/Volumes/hdd/macbook-air/workspace/projects/researcher</string>
 
     <key>StartInterval</key>
     <integer>3600</integer>
@@ -23,10 +23,10 @@
     <true/>
 
     <key>StandardOutPath</key>
-    <string>/Users/yuta/workspace/projects/researcher/logs/anthropic_research.log</string>
+    <string>/Volumes/hdd/macbook-air/workspace/projects/researcher/logs/anthropic_research.log</string>
 
     <key>StandardErrorPath</key>
-    <string>/Users/yuta/workspace/projects/researcher/logs/anthropic_research_error.log</string>
+    <string>/Volumes/hdd/macbook-air/workspace/projects/researcher/logs/anthropic_research_error.log</string>
 
     <key>EnvironmentVariables</key>
     <dict>
