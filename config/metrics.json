@@ -547,6 +547,11 @@
     "Organic Search": 1
    },
    "pv": 1,
+   "sc": {
+    "clicks": 0,
+    "impressions": 0,
+    "position": 0
+   },
    "sessions": 1,
    "users": 1
   },
@@ -557,6 +562,14 @@
    "pv": 6,
    "sessions": 8,
    "users": 6
+  },
+  "2026-11-27": {
+   "channels": {
+    "Organic Search": 3
+   },
+   "pv": 3,
+   "sessions": 3,
+   "users": 3
   }
  },
  "sitemaps": [
@@ -611,5 +624,5 @@
    2
   ]
  ],
- "updated": "2026-11-27T06:46:24"
+ "updated": "2026-11-28T08:36:52"
 }
