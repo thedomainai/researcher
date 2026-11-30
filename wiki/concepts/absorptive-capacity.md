@@ -28,3 +28,10 @@ CohenとLevinthalは、組織が外部の知識を効果的に吸収するため
 ## 参考ソース
 
 *   "Absorptive Capacity: A New Perspective on Learning and Innovation" (raw/Absorptive_Capacity__A_New_Perspective_on_Learning_and_Innovation.md)
+
+## 追加ソース（2026-12-01）
+
+* **タイトル**: Artificial intelligence cooperation and domestic absorptive capacity: evidence from ASEAN economies (2026)
+  **ファイルパス**: `raw/papers/innovation_management/artificial-intelligence-cooperation-and-domestic-absorptive-capacity-evidence-fr.md`
+* **タイトル**: When Knowing Outpaces Doing: Knowledge Management and AI Implementation Gap in Innovation Partnerships (2026)
+  **ファイルパス**: `raw/papers/innovation_management/when-knowing-outpaces-doing-knowledge-management-and-ai-implementation-gap-in-in.md`

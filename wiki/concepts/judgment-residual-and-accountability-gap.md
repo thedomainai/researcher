@@ -79,3 +79,8 @@ Birherらは、SFを、軍事自動化・人間による統制の侵食・責任
 
 * **タイトル**: AI-Driven Corporate Decision-Making and Directors' Fiduciary Duties: Can an Algorithm Replace the Boardroom? (2026)
   **ファイルパス**: `raw/papers/corporate_governance/ai-driven-corporate-decision-making-and-directors-fiduciary-duties-can-an-algori.md`
+
+## 追加ソース（2026-12-01）
+
+* **タイトル**: ARTIFICIAL INTELLIGENCE IN THE BOARDROOM: REASSESSING DIRECTORS' FIDUCIARY DUTIES AND CORPORATE ACCOUNTABILITY UNDER INDIAN COMPANY LAW (2026)
+  **ファイルパス**: `raw/papers/law/artificial-intelligence-in-the-boardroom-reassessing-directors-fiduciary-duties-.md`

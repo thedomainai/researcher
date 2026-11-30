@@ -85,3 +85,8 @@ AI Nativeな社会設計では、AIツールの配布やAIリテラシー教育�
 
 * **タイトル**: Beyond Technocentrism in AI-Supported Special Education: The PAISEN Model of Teacher-Mediated Inclusive Learning (2026)
   **ファイルパス**: `raw/papers/hci/beyond-technocentrism-in-ai-supported-special-education-the-paisen-model-of-teac.md`
+
+## 追加ソース（2026-12-01）
+
+* **タイトル**: GENERATIVE AI ADOPTION AND EMPLOYEE PERFORMANCE: THE MEDIATING ROLE OF DIGITAL COMPETENCE (2026)
+  **ファイルパス**: `raw/papers/information_systems/generative-ai-adoption-and-employee-performance-the-mediating-role-of-digital-co.md`

@@ -27456,5 +27456,162 @@
     ],
     "domain": "human_resource_management",
     "compiled_at": "2026-11-28"
+  },
+  {
+    "slug": "disclosure-threat-driven-ai-use-concealment",
+    "title_ja": "開示脅威による行動隠蔽",
+    "title_en": "Disclosure Threat-Driven Concealment",
+    "description": "能力帰属・役割・ガバナンス不確実性への脅威認知が心理的安全性を低下させ、当事者が自身の支援利用(AI等)を他者に開示せず隠す行動を誘発する構造的メカニズム。",
+    "mechanisms": [
+      "心理的安全性の低下",
+      "能力帰属への脅威",
+      "役割脅威による行動隠蔽"
+    ],
+    "related_sources": [
+      2
+    ],
+    "source_files": [
+      "raw/papers/human_resource_management/why-do-employees-hide-their-ai-use-a-disclosure-threat-model-of-shadow-ai-use.md"
+    ],
+    "domain": "human_resource_management",
+    "compiled_at": "2026-12-01"
+  },
+  {
+    "slug": "defensibility-visibility-decoupling-in-assisted-work",
+    "title_ja": "被支援作業における防御可能性と可視性の分離",
+    "title_en": "Defensibility–Visibility Decoupling in Assisted Work",
+    "description": "支援(AI等)を受けた成果物が自分の仕事として認められるには、同僚への説明に耐える「防御可能性」と、支援利用をどこまで見せるかという「可視性」という、異なる時点で決定される2つの軸が決裂しうるという構造的原理。",
+    "mechanisms": [
+      "所有権の社会的交渉",
+      "可視性と防御可能性の時間的分離",
+      "正当性の暗黙的合意形成"
+    ],
+    "related_sources": [
+      4
+    ],
+    "source_files": [
+      "raw/papers/human_resource_management/when-is-it-still-my-work-generative-ai-defensibility-and-disclosure-in-software-.md"
+    ],
+    "domain": "human_resource_management",
+    "compiled_at": "2026-12-01"
+  },
+  {
+    "slug": "reversible-capability-staged-deployment",
+    "title_ja": "能力段階化と可逆的ロールアウトによる段階的ガバナンス",
+    "title_en": "Staged Governance via Capability Sequencing and Reversible Rollout",
+    "description": "複雑システムの導入は、能力構築・試験運用・拡大・維持・停止・巻き戻しという段階間を可逆的に遷移できる構造を持つことで、不可逆的な失敗や測定誤差のリスクを管理できるという、対象を問わず成立するガバナンス原理。",
+    "mechanisms": [
+      "段階的能力構築",
+      "可逆的ロールバック機構",
+      "不可逆性のリスク低減",
+      "資源競合の調整"
+    ],
+    "related_sources": [
+      1,
+      8
+    ],
+    "source_files": [
+      "raw/papers/information_systems/capability-aware-digital-transformation-adaptive-deployment-strategies-for-enter.md",
+      "raw/papers/information_systems/the-future-of-ai-governance-in-financial-services.md"
+    ],
+    "domain": "information_systems",
+    "compiled_at": "2026-12-01"
+  },
+  {
+    "slug": "boundary-object-governance-mediation",
+    "title_ja": "境界オブジェクトによるガバナンス仲介",
+    "title_en": "Boundary-Object-Mediated Governance Across Asymmetric Communities",
+    "description": "権力・リソースが非対称な複数のコミュニティ(規制者・専門家・実務組織など)の間で、共有される成果物(境界オブジェクト)が知識とガバナンス判断を翻訳・転移・変換し、意思決定権は各コミュニティに残したまま非対称性を調整する構造。",
+    "mechanisms": [
+      "境界オブジェクトによる翻訳",
+      "知識の転移と変換",
+      "非対称な権力の調整",
+      "共有成果物による可視化と追跡可能性"
+    ],
+    "related_sources": [
+      11
+    ],
+    "source_files": [
+      "raw/papers/information_systems/knowledge-graphs-as-boundary-objects-a-sociotechnical-framework-for-data-governa.md"
+    ],
+    "domain": "information_systems",
+    "compiled_at": "2026-12-01"
+  },
+  {
+    "slug": "decision-stream-statistical-process-monitoring",
+    "title_ja": "意思決定ストリームの統計的プロセス監視",
+    "title_en": "Statistical Process Monitoring of Decision/Execution Streams",
+    "description": "システムが生成する意思決定記録と実行記録を結合した観測を確率過程として扱うことで、失敗が世界の状態を変えてしまう前に、統計的かつほぼリアルタイムにガバナンス失敗を検出できるという構造的原理。",
+    "mechanisms": [
+      "統計的工程管理",
+      "意思決定の確率過程モデリング",
+      "イベントストリームの観測可能性",
+      "リアルタイム異常検出"
+    ],
+    "related_sources": [
+      6
+    ],
+    "source_files": [
+      "raw/papers/information_systems/statistical-detection-of-governance-failure-in-production-ai.md"
+    ],
+    "domain": "information_systems",
+    "compiled_at": "2026-12-01"
+  },
+  {
+    "slug": "control-to-co-construction-regulatory-design",
+    "title_ja": "統制型から共創型への規制設計転換",
+    "title_en": "Shift from Control-Centric to Co-Constructive Regulatory Design",
+    "description": "規制対象にエージェンシーを認める共創的な規制様式は、一方的統制型の規制様式よりも多面的で望ましい帰結を生み出すという構造原理。",
+    "mechanisms": [
+      "エージェンシーの付与",
+      "多層規制の相互作用",
+      "統制とパラドックス的帰結のトレードオフ"
+    ],
+    "related_sources": [
+      7
+    ],
+    "source_files": [
+      "raw/papers/international_business/from-control-to-coconstruction-in-identity-regulation-a-systematic-review-and-an.md"
+    ],
+    "domain": "international_business",
+    "compiled_at": "2026-12-01"
+  },
+  {
+    "slug": "algorithmic-constitutionalism",
+    "title_ja": "アルゴリズム立憲主義",
+    "title_en": "Algorithmic Constitutionalism",
+    "description": "明示的な法規範が不透明なコードルールへ置き換わることで、立法的権限が事実上プログラマーやプラットフォームへ移転し、透明性と説明責任の構造が侵食される",
+    "mechanisms": [
+      "暗黙化による権力移転",
+      "営業秘密による検証不能化",
+      "説明責任の構造的回避"
+    ],
+    "related_sources": [
+      4
+    ],
+    "source_files": [
+      "raw/papers/law/the-metaphysics-of-code-how-the-programmer-became-the-legislator-algorithmic-con.md"
+    ],
+    "domain": "law",
+    "compiled_at": "2026-12-01"
+  },
+  {
+    "slug": "interpreter-dependent-meaning-construction",
+    "title_ja": "解釈者依存の意味構成",
+    "title_en": "Interpreter-Dependent Meaning Construction",
+    "description": "記号や情報は解釈者が目的を持って能動的に構成しない限り意味を獲得できず、これは人間・AIを問わない認知システムに共通する不変的制約である",
+    "mechanisms": [
+      "目的指向の能動的構成",
+      "自動的連想と解釈の分離",
+      "誤りの可能性を伴う意味確定"
+    ],
+    "related_sources": [
+      6
+    ],
+    "source_files": [
+      "raw/papers/law/part-iii-the-architecture-of-meaning.md"
+    ],
+    "domain": "law",
+    "compiled_at": "2026-12-01"
   }
 ]

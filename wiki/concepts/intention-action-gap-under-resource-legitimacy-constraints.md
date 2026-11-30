@@ -32,3 +32,8 @@
 
 * **タイトル**: Youth Entrepreneurship in the Digital Era: A Systematic Review and Capability Formation-Activation Framework (2026)
   **ファイルパス**: `raw/papers/entrepreneurship/youth-entrepreneurship-in-the-digital-era-a-systematic-review-and-capability-for.md`
+
+## 追加ソース（2026-12-01）
+
+* **タイトル**: Bridging the intention–behavior gap in psychologically informed musculoskeletal rehabilitation: A con-vergent mixed-methods investigation and the triadic care model (2027)
+  **ファイルパス**: `raw/papers/international_business/bridging-the-intentionbehavior-gap-in-psychologically-informed-musculoskeletal-r.md`

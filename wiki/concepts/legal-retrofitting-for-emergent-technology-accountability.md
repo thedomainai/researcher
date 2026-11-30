@@ -34,3 +34,8 @@ AIや自動意思決定(ADM)に関する新規制定法がまだ整わない段�
 
 * **タイトル**: Retrofitters, pragmatists, and activists: public interest litigation for accountable automated decision-making (2026)
   **ファイルパス**: `raw/papers/behavioral_economics/retrofitters-pragmatists-and-activists-public-interest-litigation-for-accountabl.md`
+
+## 追加ソース（2026-12-01）
+
+* **タイトル**: THE JUDICIAL COMMENTARY ON ALGORITHMIC TORTS IN LIGHT OF LEX AETERNUM ALGORITHMICUM A Foundational Study of Strict Algorithmic Liability, Digital Causation, and Remedies for Autonomous Harm Series: Commentaries on Lex Aeternum (2026)
+  **ファイルパス**: `raw/papers/law/the-judicial-commentary-on-algorithmic-torts-in-light-of-lex-aeternum-algorithmi.md`

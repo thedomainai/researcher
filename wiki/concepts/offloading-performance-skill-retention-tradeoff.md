@@ -90,3 +90,8 @@
 
 * **タイトル**: BEYOND PRODUCTIVITY Artificial Intelligence, Human Capability Formation, and a Systemic Framework for Evaluating Automation As a Conceptual Framework Grounded in Eudaimonia (2026)
   **ファイルパス**: `raw/papers/economics/beyond-productivity-artificial-intelligence-human-capability-formation-and-a-sys.md`
+
+## 追加ソース（2026-12-01）
+
+* **タイトル**: Artificial Intelligence: Learning Flow in 30 Years (2026)
+  **ファイルパス**: `raw/papers/innovation_management/artificial-intelligence-learning-flow-in-30-years.md`

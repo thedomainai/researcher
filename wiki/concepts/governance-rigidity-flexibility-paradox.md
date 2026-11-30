@@ -98,3 +98,8 @@ Grimmer et al. (2026) は、外部インセンティブと内部能力ギャッ�
 - 著者: Teri Grimmer, Wookyoung Kim, Harim Jung, Mike Eom
 - 年: 2026
 - ファイル: raw/papers/business_ethics_csr/building-esg-reporting-architecture-capabilities-through-artificial-intelligence.md
+
+## 追加ソース（2026-12-01）
+
+* **タイトル**: A System Dynamics Approach to AI Risk Governance and Organizational Resilience in SMEs: Modeling the Trade-off Between Innovation and Compliance (2026)
+  **ファイルパス**: `raw/papers/innovation_management/a-system-dynamics-approach-to-ai-risk-governance-and-organizational-resilience-i.md`

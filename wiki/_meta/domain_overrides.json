@@ -17,6 +17,15 @@
    "systems_engineering"
   ]
  },
+ "adaptive-niche-construction": {
+  "at": "2026-11-30T21:38:58+00:00",
+  "cluster": "systems",
+  "domains": [
+   "evolutionary_biology",
+   "complexity_science",
+   "organization_science"
+  ]
+ },
  "agentic-ai-and-llm-applications": {
   "at": "2026-10-01T05:09:37+00:00",
   "cluster": "ai",
@@ -24,6 +33,15 @@
    "ai_ml",
    "systems_engineering",
    "information_systems"
+  ]
+ },
+ "agentic-era-task-decomposition": {
+  "at": "2026-11-30T21:38:58+00:00",
+  "cluster": "ai",
+  "domains": [
+   "ai_ml",
+   "systems_engineering",
+   "cognitive_science"
   ]
  },
  "agi-governance-digital-nudging": {
@@ -294,6 +312,15 @@
    "ai_ml"
   ]
  },
+ "ai-native-ambidexterity": {
+  "at": "2026-11-30T21:38:58+00:00",
+  "cluster": "organization",
+  "domains": [
+   "innovation_management",
+   "strategic_management",
+   "organization_science"
+  ]
+ },
  "ai-precision-agriculture": {
   "at": "2026-10-01T05:10:04+00:00",
   "cluster": "ai",
@@ -374,6 +401,15 @@
    "law"
   ]
  },
+ "algorithmic-accountability-stack": {
+  "at": "2026-11-30T21:38:58+00:00",
+  "cluster": "ai",
+  "domains": [
+   "ai_ml",
+   "law",
+   "business_ethics_csr"
+  ]
+ },
  "algorithmic-transparency-paradox": {
   "at": "2026-10-01T05:10:41+00:00",
   "cluster": "ai",
@@ -434,6 +470,15 @@
    "operations_management"
   ]
  },
+ "bounded-rationality-augmentation": {
+  "at": "2026-11-30T21:38:58+00:00",
+  "cluster": "economics",
+  "domains": [
+   "behavioral_economics",
+   "cognitive_science",
+   "ai_ml"
+  ]
+ },
  "clinical-ai-governance": {
   "at": "2026-10-01T05:10:41+00:00",
   "cluster": "ai",
@@ -449,6 +494,15 @@
   "domains": [
    "ai_ml",
    "information_systems"
+  ]
+ },
+ "cognitive-load-redistribution": {
+  "at": "2026-11-30T21:38:58+00:00",
+  "cluster": "cognition",
+  "domains": [
+   "cognitive_science",
+   "human_resource_management",
+   "psychology"
   ]
  },
  "cognitive-offloading-ai": {
@@ -513,6 +567,15 @@
    "information_systems"
   ]
  },
+ "distributed-cognition-infrastructure": {
+  "at": "2026-11-30T21:38:58+00:00",
+  "cluster": "cognition",
+  "domains": [
+   "cognitive_science",
+   "systems_engineering",
+   "organization_science"
+  ]
+ },
  "distributed-cognitive-load": {
   "at": "2026-10-01T05:10:41+00:00",
   "cluster": "cognition",
@@ -520,6 +583,15 @@
    "cognitive_science",
    "hci",
    "ai_ml"
+  ]
+ },
+ "dynamic-capability-regeneration": {
+  "at": "2026-11-30T21:38:58+00:00",
+  "cluster": "organization",
+  "domains": [
+   "strategic_management",
+   "organization_science",
+   "innovation_management"
   ]
  },
  "efficient-llm-reasoning": {
@@ -570,6 +642,15 @@
    "ai_ml",
    "systems_engineering",
    "operations_research"
+  ]
+ },
+ "federated-governance-model": {
+  "at": "2026-11-30T21:38:58+00:00",
+  "cluster": "organization",
+  "domains": [
+   "corporate_governance",
+   "law",
+   "information_systems"
   ]
  },
  "generative-ai-and-llms": {
@@ -707,6 +788,15 @@
    "organization_science"
   ]
  },
+ "human-centered-value-alignment": {
+  "at": "2026-11-30T21:38:58+00:00",
+  "cluster": "ai",
+  "domains": [
+   "ai_ml",
+   "philosophy",
+   "business_ethics_csr"
+  ]
+ },
  "human-provenance-attribution-framework": {
   "at": "2026-10-01T05:11:32+00:00",
   "cluster": "ai",
@@ -714,6 +804,24 @@
    "ai_ml",
    "information_systems",
    "corporate_governance"
+  ]
+ },
+ "identity-incentive-alignment-framework": {
+  "at": "2026-11-30T21:38:58+00:00",
+  "cluster": "economics",
+  "domains": [
+   "behavioral_economics",
+   "human_resource_management",
+   "organization_science"
+  ]
+ },
+ "institutional-trust-architecture": {
+  "at": "2026-11-30T21:38:58+00:00",
+  "cluster": "society",
+  "domains": [
+   "sociology",
+   "organization_science",
+   "law"
   ]
  },
  "intelligent-healthcare-ai-systems": {
@@ -754,6 +862,15 @@
   "domains": [
    "ai_ml",
    "complexity_science"
+  ]
+ },
+ "labor-task-substitution-matrix": {
+  "at": "2026-11-30T21:38:58+00:00",
+  "cluster": "economics",
+  "domains": [
+   "economics",
+   "human_resource_management",
+   "innovation_management"
   ]
  },
  "llm-alignment-trust-sycophancy": {
@@ -821,6 +938,15 @@
   "domains": [
    "ai_ml",
    "information_systems"
+  ]
+ },
+ "mixed-initiative-orchestration": {
+  "at": "2026-11-30T21:38:58+00:00",
+  "cluster": "ai",
+  "domains": [
+   "hci",
+   "ai_ml",
+   "systems_engineering"
   ]
  },
  "multi-agent-system-security-and-trust": {
@@ -908,6 +1034,24 @@
    "ai_ml"
   ]
  },
+ "power-knowledge-asymmetry-mapping": {
+  "at": "2026-11-30T21:38:58+00:00",
+  "cluster": "society",
+  "domains": [
+   "sociology",
+   "business_ethics_csr",
+   "philosophy"
+  ]
+ },
+ "predictive-agency": {
+  "at": "2026-11-30T21:38:58+00:00",
+  "cluster": "cognition",
+  "domains": [
+   "cognitive_science",
+   "ai_ml",
+   "evolutionary_biology"
+  ]
+ },
  "predictive-processing-architecture": {
   "at": "2026-10-01T05:12:02+00:00",
   "cluster": "cognition",
@@ -934,12 +1078,30 @@
    "business_ethics_csr"
   ]
  },
+ "resilient-sociotechnical-design": {
+  "at": "2026-11-30T21:38:58+00:00",
+  "cluster": "systems",
+  "domains": [
+   "systems_engineering",
+   "organization_science",
+   "complexity_science"
+  ]
+ },
  "reward-hacking": {
   "at": "2026-10-01T05:12:02+00:00",
   "cluster": "ai",
   "domains": [
    "ai_ml",
    "systems_engineering"
+  ]
+ },
+ "scaling-law-organizational-analogy": {
+  "at": "2026-11-30T21:38:58+00:00",
+  "cluster": "ai",
+  "domains": [
+   "ai_ml",
+   "organization_science",
+   "operations_research"
   ]
  },
  "self-determination-theory": {
@@ -982,6 +1144,15 @@
    "hci"
   ]
  },
+ "sociotechnical-coevolution": {
+  "at": "2026-11-30T21:38:58+00:00",
+  "cluster": "society",
+  "domains": [
+   "sociology",
+   "history_of_technology",
+   "systems_engineering"
+  ]
+ },
  "statistical-decision-making-in-medical-research": {
   "at": "2026-10-01T05:12:02+00:00",
   "cluster": "organization",
@@ -995,6 +1166,15 @@
   "cluster": "ai",
   "domains": [
    "ai_ml"
+  ]
+ },
+ "techno-institutional-transition-analysis": {
+  "at": "2026-11-30T21:38:58+00:00",
+  "cluster": "society",
+  "domains": [
+   "law",
+   "innovation_management",
+   "history_of_technology"
   ]
  },
  "technological-determinism-resistance": {

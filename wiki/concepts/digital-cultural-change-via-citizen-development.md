@@ -42,3 +42,8 @@
 ## 参考ソース
 
 * Julia Maria Kraus (2026). *When Code Meets Culture: How Citizen Development Triggers Cultural Change*. (leadership_ob)
+
+## 追加ソース（2026-12-01）
+
+* **タイトル**: Operationalising Generative AI in Subsurface Operations: A Low-Code Well Passport Skill Built by the End User (2026)
+  **ファイルパス**: `raw/papers/human_resource_management/operationalising-generative-ai-in-subsurface-operations-a-low-code-well-passport.md`

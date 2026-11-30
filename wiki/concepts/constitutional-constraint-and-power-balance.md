@@ -103,3 +103,8 @@ AIが推奨・分析・実行を行う領域においても、根本的な決定
 6. **A Global AI-Ready ICT Infrastructure Governance Framework for Autonomous Telecommunications and Data-Centre Ecosystems**
    著者: M. Rizwan Yasin | 年: 2026
    File: raw/papers/ai_governance/a-global-ai-ready-ict-infrastructure-governance-framework-for-autonomous-telecom.md
+
+## 追加ソース（2026-12-01）
+
+* **タイトル**: The Attention Economy from the Perspective of Constitutional Law (2027)
+  **ファイルパス**: `raw/papers/law/the-attention-economy-from-the-perspective-of-constitutional-law.md`

@@ -65,3 +65,10 @@ AI Nativeな社会設計では、AIが交渉・助言・環境適応・意思決
 
 * **タイトル**: Responsible AI in Academic Research: A Systematic Review of Ethical Principles, Challenges, and Future Directions (2026)
   **ファイルパス**: `raw/papers/ai_governance/responsible-ai-in-academic-research-a-systematic-review-of-ethical-principles-ch.md`
+
+## 追加ソース（2026-12-01）
+
+* **タイトル**: Order, Role, and Individual : A Critique of Modern Legal Person Theory (2026)
+  **ファイルパス**: `raw/papers/law/order-role-and-individual-a-critique-of-modern-legal-person-theory.md`
+* **タイトル**: THE DOCTRINE OF MENS REA MACHINA: CRIMINAL LIABILITY FOR AUTONOMOUS AI DECISIONS AND ALGORITHMIC CRIMINAL LAW (2026)
+  **ファイルパス**: `raw/papers/law/the-doctrine-of-mens-rea-machina-criminal-liability-for-autonomous-ai-decisions-.md`

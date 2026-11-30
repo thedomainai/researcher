@@ -77,3 +77,8 @@ Ezeらの循環型製造におけるAI・IoT・ブロックチェーン統合の
    File: raw/papers/business_ethics_csr/integration-of-digital-technologies-ai-iot-and-blockchain-for-circular-manufactu.md
 5. Hajar Niroomand, Cherie Noteboom (2026)「AI Privacy Risks in Project Management」
    File: raw/papers/cognitive_science/ai-privacy-risks-in-project-management.md
+
+## 追加ソース（2026-12-01）
+
+* **タイトル**: Supply chain resilience in the era of geopolitical disruptions: a capability-based co-evolutionary framework for supply chain resilience (2026)
+  **ファイルパス**: `raw/papers/international_business/supply-chain-resilience-in-the-era-of-geopolitical-disruptions-a-capability-base.md`

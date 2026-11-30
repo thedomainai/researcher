@@ -68,3 +68,8 @@ AI Nativeな社会設計にとって重要なのは、性能指標や導入完�
 4. 著者不明 (2026). *Organizational Change and Management Innovation in the Construction of Ai Data Centers under the Background of "Artificial Intelligence+"*. File: raw/papers/innovation_management/organizational-change-and-management-innovation-in-the-construction-of-ai-data-c.md
 5. Gleb V. Ovchinnikov, Alexander E. Trubin, Tatyana V. Artemova, Oleg P. Kultygin (2026). *Analysis of Management Approaches and Development of a Methods for Integrating Machine Learning Models into Business Process Management*. File: raw/papers/international_business/analysis-of-management-approaches-and-development-of-a-methods-for-integrating-m.md
 6. Björn-Lennart Eger, Barbara Dinter (2026). *Agentic AI In Business Processes: A Conceptually Grounded Analysis Of Open-Source Implementations*. File: raw/papers/international_business/agentic-ai-in-business-processes-a-conceptually-grounded-analysis-of-open-source.md
+
+## 追加ソース（2026-12-01）
+
+* **タイトル**: From Pilot to Enterprise Scale: Lessons Learned from Delivering Ai Solutions Across Diverse Industries and Stakeholder Ecosystems (2026)
+  **ファイルパス**: `raw/papers/innovation_management/from-pilot-to-enterprise-scale-lessons-learned-from-delivering-ai-solutions-acro.md`

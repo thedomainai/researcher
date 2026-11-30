@@ -90,3 +90,10 @@ Ueda(2026)は、能力の異なる自動化システムを人々が使う混在�
    File: raw/papers/systems_engineering/the-changing-role-of-psychologists-in-the-age-of-artificial-intelligence-automat.md
 6. Joy Aifuobhokhan ほか (2026)「The AI-CDSS Evidence Gap: A Critical Analysis of Outcome Measurement, Human-AI Interaction, and Implementation Validation」
    File: raw/papers/systems_engineering/the-ai-cdss-evidence-gap-a-critical-analysis-of-outcome-measurement-human-ai-int.md
+
+## 追加ソース（2026-12-01）
+
+* **タイトル**: AI Inventorship in Patent Law: Comparative Doctrine, Regulatory Divergence, and Harmonized Reform (2026)
+  **ファイルパス**: `raw/papers/law/ai-inventorship-in-patent-law-comparative-doctrine-regulatory-divergence-and-har.md`
+* **タイトル**: Governing Agentic AI in Africa: A Systematic Literature Review of Ethical Challenges, Framework Gaps, and Ubuntu-Informed Governance Solutions (2026)
+  **ファイルパス**: `raw/papers/law/governing-agentic-ai-in-africa-a-systematic-literature-review-of-ethical-challen.md`

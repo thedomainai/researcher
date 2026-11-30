@@ -560,6 +560,11 @@
     "Organic Search": 6
    },
    "pv": 6,
+   "sc": {
+    "clicks": 0,
+    "impressions": 0,
+    "position": 0
+   },
    "sessions": 8,
    "users": 6
   },
@@ -568,8 +573,31 @@
     "Organic Search": 3
    },
    "pv": 3,
+   "sc": {
+    "clicks": 0,
+    "impressions": 0,
+    "position": 0
+   },
    "sessions": 3,
    "users": 3
+  },
+  "2026-11-28": {
+   "channels": {
+    "AI Assistant": 2,
+    "Direct": 1,
+    "Organic Search": 2
+   },
+   "pv": 5,
+   "sessions": 6,
+   "users": 5
+  },
+  "2026-11-29": {
+   "channels": {
+    "Organic Search": 1
+   },
+   "pv": 1,
+   "sessions": 1,
+   "users": 1
   }
  },
  "sitemaps": [
@@ -593,7 +621,7 @@
   ],
   [
    "/researcher/",
-   5
+   7
   ],
   [
    "/graph/",
@@ -608,11 +636,11 @@
    3
   ],
   [
-   "/researcher/concepts/cultural-dimensions-framework/",
-   2
+   "/researcher/concepts/ecological-resilience-and-stability/",
+   3
   ],
   [
-   "/researcher/concepts/ecological-resilience-and-stability/",
+   "/researcher/concepts/cultural-dimensions-framework/",
    2
   ],
   [
@@ -624,5 +652,5 @@
    2
   ]
  ],
- "updated": "2026-11-28T08:36:52"
+ "updated": "2026-11-30T07:21:56"
 }

@@ -79,3 +79,8 @@ E7諸国のAI採用を分析した研究 [6] は、2004〜2024年のパネルデ
 5. Xiao Ren, Peiyao Li, Saeedeh Kamyabi Azar (2026). *A mixed-methods evaluation of an AI-powered adaptive learning system for professional english training*. File: `raw/papers/international_business/a-mixed-methods-evaluation-of-an-ai-powered-adaptive-learning-system-for-profess.md`
 6. Fan Bu, Muhammad Adil Javed, Umair Kashif (2026). *Sustainable Artificial Intelligence Adoption in E7 Economies: The Roles of Education, Foreign Direct Investment, Economic Growth and Carbon Emissions*. File: `raw/papers/international_business/sustainable-artificial-intelligence-adoption-in-e7-economies-the-roles-of-educat.md`
 7. Ove Østerlie (2026). *Artificial Intelligence in Physical Education*. File: `raw/papers/innovation_management/artificial-intelligence-in-physical-education.md`
+
+## 追加ソース（2026-12-01）
+
+* **タイトル**: Sovereign AI in the Developing Global South: Architecting Strategic Autonomy in the Intelligence Economy (2026)
+  **ファイルパス**: `raw/papers/international_business/sovereign-ai-in-the-developing-global-south-architecting-strategic-autonomy-in-t.md`

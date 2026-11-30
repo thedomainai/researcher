@@ -125,6 +125,12 @@
   "title_en": "Web-Based Adaptive Knowledge Infrastructures",
   "why": "読者のニーズに応じて情報を動的に再構成する設計は、組織が専門知識を効率的に蓄積・共有する際の参考になる。"
  },
+ "adaptive-niche-construction": {
+  "at": "2026-11-30T21:39:31+00:00",
+  "summary": "知的システムは環境に受動的に適応するだけでなく、自ら環境を能動的に再構成し双方向の共進化を遂げるとする理論的フレームワークである。",
+  "title_en": "Adaptive Niche Construction",
+  "why": "AI導入時は既存組織にAIを合わせるだけでなく、組織構造や制度そのものを同時に再設計する必要がある。"
+ },
  "adaptive-reduction-theory-art": {
   "at": "2026-10-01T09:37:00+00:00",
   "summary": "生物・市場・ガバナンス・AIなど異なる領域の存続可能なシステムに共通する「削減・隠れた残余・キャリブレーション」という構造的文法をARTは統一的に説明する。",
@@ -244,6 +250,12 @@
   "summary": "製造業のデジタルスレッドにエージェント型AIを統合し、不適合の検知から原因分析・是正処置の立案までマスターエージェントが自律的に調整する。",
   "title_en": "Agentic Digital Thread",
   "why": "厳格な品質管理が必要な製造現場で、不適合対応の迅速化とヒューマンエラー削減につながる。"
+ },
+ "agentic-era-task-decomposition": {
+  "at": "2026-11-30T21:39:31+00:00",
+  "summary": "自律的AIエージェントが長期目標を達成するため、ツール利用・記憶管理・計画戦略を統合しつつタスクを階層的かつ動的に分解する設計パターンである。",
+  "title_en": "Agentic Era Task Decomposition",
+  "why": "分解の粒度やツール選択の根拠、メモリ管理を明示的に設計することが、エージェントの信頼性と生産性を左右する。"
  },
  "agentic-formulation-discovery": {
   "at": "2026-10-01T09:36:51+00:00",
@@ -1193,6 +1205,12 @@
   "title_en": "AI/ML Methods",
   "why": ""
  },
+ "ai-native-ambidexterity": {
+  "at": "2026-11-30T21:39:31+00:00",
+  "summary": "AIが並列処理能力を用いて探索と深化を自律的に切り替え、人間管理者の負担を軽減しながら両者を同時推進する組織戦略である。",
+  "title_en": "AI-Native Organizational Ambidexterity",
+  "why": "AIに資源配分を動的に委ねる設計を導入すれば、急速な環境変化への対応とコア事業の優位性維持を両立しやすくなる。"
+ },
  "ai-native-assessment": {
   "at": "2026-10-01T09:40:26+00:00",
   "summary": "AIネイティブ・アセスメントは不正防止の対症療法を超え、AIを評価基盤に組み込みながら批判的思考など人間固有のスキルを測定・育成する評価パラダイムである。",
@@ -1385,6 +1403,12 @@
   "title_en": "Algorithm Aversion and Transparency in Healthcare",
   "why": "医療AIの実用化には性能向上だけでなく、人間バイアスを前提とした信頼構築策の設計が求められる。"
  },
+ "algorithmic-accountability-stack": {
+  "at": "2026-11-30T21:39:31+00:00",
+  "summary": "AIの意思決定への説明責任を、技術的説明可能性・法的正当性・組織的監査という三層で統合的に実現する設計フレームワークである。",
+  "title_en": "Algorithmic Accountability Stack",
+  "why": "単一層だけの対応では説明責任が形骸化するため、組織は三層を同時に構築する体制を整える必要がある。"
+ },
  "algorithmic-bias-fairness": {
   "at": "2026-10-01T09:41:14+00:00",
   "summary": "アルゴリズムバイアスと公平性は、アルゴリズムが価値中立ではなく、医療費等のプロキシ変数選定を通じて人種間格差を構造的に再生産しうることを示す。",
@@ -1402,6 +1426,12 @@
   "summary": "現場管理は人間かアルゴリズムかの二者択一ではなく、指示・評価・規律の各局面で両者が役割を分担し協働する形態が一般化している。",
   "title_en": "Algorithmic Co-Supervision",
   "why": "AI管理ツール導入時は人間とアルゴリズムの権限分担を各統制局面ごとに設計し比較できる枠組みを持つ必要がある。"
+ },
+ "algorithmic-constitutionalism": {
+  "at": "2026-11-30T21:39:31+00:00",
+  "summary": "立法権限が議会からコードを書く企業へ静かに移転し、営業秘密により検証不能な規則が統治を担うようになる構造を指す概念である。",
+  "title_en": "Algorithmic Constitutionalism",
+  "why": "AIを導入する組織は、意思決定ルールの開示・監査可能性・責任帰属・人間の拒否権を設計段階から組み込む必要がある。"
  },
  "algorithmic-dramaturgy": {
   "at": "2026-10-01T09:40:42+00:00",
@@ -1787,6 +1817,12 @@
   "title_en": "Boundary-First Architecture and Modular Governance",
   "why": "AI導入では技術選定を先行させがちだが、管轄やデータ越境の制約を先に確定し用途別統治を設計してから最適化すべきだと示す。"
  },
+ "boundary-object-governance-mediation": {
+  "at": "2026-11-30T21:39:31+00:00",
+  "summary": "規制者・開発者・現場組織など非対称な立場のコミュニティ間で、各者の決定権を保持したまま知識を橋渡しする共有成果物によるガバナンス仲介の考え方である。",
+  "title_en": "Boundary Objects as Governance Mediators",
+  "why": "AIガバナンスを単一主体に集権化せず、モデルカードやデータ系譜図のような境界オブジェクトを設計すれば協調と自律性を両立できる。"
+ },
  "bounded-cyber-self-defense": {
   "at": "2026-10-01T09:41:56+00:00",
   "summary": "侵入が進行中の段階で自組織管理下のネットワーク内に限定し、欺瞞・封じ込め・帰属特定・回復を同時に行う合法的かつ倫理的な自己防衛フレームワークである。",
@@ -1804,6 +1840,12 @@
   "summary": "人間は認知・情報・時間の制約により効用最大化でなく満足基準を満たす解で意思決定を終えるという限定合理性を、アイデンティティや習慣の作用とあわせて説明する。",
   "title_en": "Bounded Rationality and Decision-Making Models",
   "why": "AIによる意思決定支援を設計する際は、利用者が最適解でなく満足解や習慣的反応で行動することを前提にする必要がある。"
+ },
+ "bounded-rationality-augmentation": {
+  "at": "2026-11-30T21:39:31+00:00",
+  "summary": "人間の時間・記憶・計算力という認知的制約をAIが補完し、思考過程の各段階に統合することで意思決定の質と速度を高める設計原理である。",
+  "title_en": "Bounded Rationality Augmentation",
+  "why": "AIを単なる自動化ではなく判断を拡張する仕組みとして位置づけ、説明可能性と信頼の醸成を同時に設計する必要がある。"
  },
  "brain-computer-interfaces": {
   "at": "2026-10-01T09:41:56+00:00",
@@ -2128,6 +2170,12 @@
   "summary": "認知負荷理論や分散認知理論などに基づき、AIが人間の有限な作業記憶や判断資源に合わせて情報処理を配分する設計原理である。",
   "title_en": "Cognitive Load Optimization Framework",
   "why": "人間の認知容量を前提にAIの出力量や提示方法を設計しないと、能力拡張がかえって判断の質を損なう恐れがある。"
+ },
+ "cognitive-load-redistribution": {
+  "at": "2026-11-30T21:39:31+00:00",
+  "summary": "AIが定型的で負荷の高いタスクを担い、人間の限られた認知資源を創造的・戦略的なタスクへ意図的に再配分するワークフロー設計原理である。",
+  "title_en": "Cognitive Load Redistribution",
+  "why": "タスク空間を可視化し、AIと人間の認知的役割分担を状況に応じて動的に調整する設計が生産性向上につながる。"
  },
  "cognitive-load-theory": {
   "at": "2026-10-01T09:43:33+00:00",
@@ -2477,6 +2525,12 @@
   "title_en": "Control Invocation Before Decision Closure",
   "why": "AIが人間より速く決定を完結させる環境では、介入の到達タイミングを設計段階で保証する仕組みが要る。"
  },
+ "control-to-co-construction-regulatory-design": {
+  "at": "2026-11-30T21:39:31+00:00",
+  "summary": "個人や集団を規制する際、一方的に枠をはめる統制型より主体性を認める共創型の方が、個人・チーム・組織の各レベルで望ましい帰結をもたらすという知見である。",
+  "title_en": "From Control to Co-Construction Regulatory Design",
+  "why": "AIが評価や行動誘導の規制者となる場合も、異議申立てや交渉の余地を組み込む設計が統制強化の副作用を抑える。"
+ },
  "conversational-agent-embodied-interaction": {
   "at": "2026-10-01T09:45:15+00:00",
   "summary": "テキストや音声だけでなく手の動きや触覚的操作を認識し、身体的スキル習得をリアルタイムに支援する対話型AIの枠組みである。",
@@ -2801,6 +2855,12 @@
   "title_en": "Decision Rights Redistribution Under Information Processing Shift",
   "why": "AI導入は単なる業務支援の追加ではなく、権限配分と統制構造そのものを再設計する機会として扱う必要がある。"
  },
+ "decision-stream-statistical-process-monitoring": {
+  "at": "2026-11-30T21:39:31+00:00",
+  "summary": "意思決定記録と実行記録を結合したログを確率過程として扱い、統計的工程管理によりガバナンス失敗を事後ではなく進行中に検出する原理である。",
+  "title_en": "Statistical Process Monitoring of Decision Streams",
+  "why": "既存のログを確率変数として再設計すれば、新たな監視基盤を追加せずに失敗を世界に影響する前に検出できる。"
+ },
  "decision-time-evidence-binding": {
   "at": "2026-10-01T09:46:34+00:00",
   "summary": "決定時点で証拠と方針バージョンを結合しなければ事後の説明責任は構造的に再構築不能であり、これは人間とAIの双方に共通する。",
@@ -2860,6 +2920,12 @@
   "summary": "自動化やAIへの依存は主観的信頼ではなく累積的なデフォルト提示・UI設計・リスクの有無によって非対称に決まり、自己申告の信頼は行動を予測しない。",
   "title_en": "Default Reliance and Trust-Behavior Decoupling",
   "why": "信頼スコアの最適化よりデフォルト設計やリスク文脈の管理こそが利用者の実際の依存行動を左右する。"
+ },
+ "defensibility-visibility-decoupling-in-assisted-work": {
+  "at": "2026-11-30T21:39:32+00:00",
+  "summary": "AI支援下の仕事の所有権は成果物を手直しする段階で決まる防御可能性と共有時に開示するかで決まる可視性という別時点の2軸に分かれ両者は一致しない。",
+  "title_en": "Defensibility-Visibility Decoupling in AI-Assisted Work",
+  "why": "開示ポリシーは調整段階と共有段階を別チェックポイントとして設計し、公式ルール欠如が個人の開示判断に規範形成を委ねる点に留意すべきだ。"
  },
  "defensive-explainability-and-navigational-friction": {
   "at": "2026-10-01T09:46:38+00:00",
@@ -3101,6 +3167,12 @@
   "title_en": "Disclosure Saturation and Trust-Based Selection Pressure",
   "why": "AIが報告書を大量生成できる時代こそ、開示量の増加ではなく信頼形成と利害構造の設計が透明性向上の鍵となる。"
  },
+ "disclosure-threat-driven-ai-use-concealment": {
+  "at": "2026-11-30T21:39:32+00:00",
+  "summary": "能力帰属・役割・ガバナンス不確実性という3種の開示脅威が心理的安全性を下げ、従業員がAI利用を隠すシャドーAI利用を誘発する構造的メカニズムである。",
+  "title_en": "Disclosure Threat-Driven AI Use Concealment",
+  "why": "開示コストを評価から切り離し役割とガバナンスを明確化しない限り、組織はAI利用の実態とリスクを把握できなくなる。"
+ },
  "discretion-relocation-to-design-parameters": {
   "at": "2026-10-01T09:47:16+00:00",
   "summary": "AI導入は裁量を消さず、現場判断から特徴量や閾値など上流の設計選択へ移すが、その選択は記録に残らず責任主体が希薄化する。",
@@ -3130,6 +3202,12 @@
   "summary": "小さなAIの介入が局所的に積み重なり組織全体の編成を変えるが、定着の成否は技術力よりも組織整列とガバナンスで決まる。",
   "title_en": "Distributed Agency and Assemblage Reconfiguration",
   "why": "AIを安定した職場に追加する道具として扱うと設計を誤り、関係構造そのものを設計対象とすべきである。"
+ },
+ "distributed-cognition-infrastructure": {
+  "at": "2026-11-30T21:39:32+00:00",
+  "summary": "認知は個人の頭の中に閉じず人間・AI・道具・環境に分散して実現されるという原理に基づき、組織の認知能力を意図的に設計する枠組みである。",
+  "title_en": "Distributed Cognition Infrastructure",
+  "why": "AIツールを単に配置するだけでは組織の認知能力は向上せず、人間とAIの役割分担と環境設計を同時に行う必要がある。"
  },
  "distributed-cognitive-load": {
   "at": "2026-10-01T09:47:16+00:00",
@@ -3178,6 +3256,12 @@
   "summary": "AIは組織の探索と活用の両利きバランスを最適化し、学習能力そのものを増幅することで、単純な自動化を超えた持続的適応力を生み出す。",
   "title_en": "Dynamic Capability Amplification",
   "why": "AI導入を効率化だけに使うとタスク置換パラドックスに陥るため、学習能力の増幅を設計目的に据える必要がある。"
+ },
+ "dynamic-capability-regeneration": {
+  "at": "2026-11-30T21:39:32+00:00",
+  "summary": "AI統合環境での急速な変化に対応するため、組織が既存能力の活用と新領域の探索を両立させながら能力体系を継続的に感知・再構成するメカニズムである。",
+  "title_en": "Dynamic Capability Regeneration",
+  "why": "組織はAI導入を一度の変更で終わらせず、能力更新を継続的な学習プロセスとして制度化する必要がある。"
  },
  "dynamic-panel-econometrics": {
   "at": "2026-10-01T09:47:55+00:00",
@@ -3778,6 +3862,12 @@
   "summary": "AI学習用データの著作権侵害を巡り、米国は変容的利用としてフェアユースを柔軟に認める一方、ウズベキスタンは厳格な著作権制度のためAI開発に法的リスクが生じている。",
   "title_en": "Fair Use in AI Training",
   "why": "AIを開発する組織にとって、学習データの著作権リスクは法域の柔軟性次第で大きく異なり、法制度の整備がAI開発可否を左右する。"
+ },
+ "federated-governance-model": {
+  "at": "2026-11-30T21:39:32+00:00",
+  "summary": "各組織単位がプライバシーと自律性を保ちながら独立してAI倫理を実装し、共通の価値基準を超組織的に調和させる分散型ガバナンス設計である。",
+  "title_en": "Federated Governance Model",
+  "why": "中央集権的なトップダウン管理に頼らず、分散的な監査と適応的な規範進化を組み込むガバナンス設計が求められる。"
  },
  "federated-learning": {
   "at": "2026-10-01T09:50:33+00:00",
@@ -4607,6 +4697,12 @@
   "title_en": "Human-Centered Capability Accumulation and Socio-Technical Fit",
   "why": "AI導入を道具の性能だけで評価すると失敗する。知識蓄積の経路と参加の余地、制度基盤、利害調整を同時に設計する必要がある。"
  },
+ "human-centered-value-alignment": {
+  "at": "2026-11-30T21:39:32+00:00",
+  "summary": "AIの目的関数を効率性一辺倒ではなく自律性・公正性・幸福など人間の多元的価値観に整合させ、人間が最終的な制御権を保持する設計手法である。",
+  "title_en": "Human-Centered Value Alignment",
+  "why": "AIシステムの報酬設計時に人間の自律性を奪わない増強型の目的関数を組み込み、整合性を継続的に検証する仕組みが必要になる。"
+ },
  "human-computer-interaction-neural-plasticity": {
   "at": "2026-10-01T09:53:25+00:00",
   "summary": "HCIと神経可塑性の関係を扱うこの学際領域には標準化報告ガイドSC-HCIが策定され、研究間の比較と再現性の確保に役立てられている。",
@@ -4738,6 +4834,12 @@
   "summary": "強いITアイデンティティと高い自尊心を持つ有能なユーザーほど、新技術が自己定義を脅かすと感じ、採用をあえて拒絶する心理的メカニズムである。",
   "title_en": "Identity-Driven Technology Rejection (The Esteem Trap)",
   "why": "AIシステムを普及させる組織は、機能的優位性の訴求だけでなく、ユーザーの既存アイデンティティを補強する導入設計が必要になる。"
+ },
+ "identity-incentive-alignment-framework": {
+  "at": "2026-11-30T21:39:32+00:00",
+  "summary": "AI導入による職業的アイデンティティの変容と組織のインセンティブ構造との間に生じるズレを診断し介入点を提示する行動経済学的フレームワークである。",
+  "title_en": "Identity-Incentive Alignment Framework",
+  "why": "組織はAIスキル研修だけでなく、従業員の自己像と報酬・評価制度を整合させる設計を行わなければ離職やモラール低下を招く。"
  },
  "identity-mediated-nudge-effect": {
   "at": "2026-11-25T00:43:06+00:00",
@@ -4967,6 +5069,12 @@
   "title_en": "Institutional Steering of AI Competition",
   "why": "組織は規制や認証制度への対応を単なるコストでなく競争優位の設計要素として位置づける必要がある。"
  },
+ "institutional-trust-architecture": {
+  "at": "2026-11-30T21:39:32+00:00",
+  "summary": "社会的信頼はルール体系と関係性ネットワークの二重構造で成立し、AI導入が意思決定の不透明化を通じてこの信頼基盤の再設計を要求するという理論枠組みである。",
+  "title_en": "Institutional Trust Architecture",
+  "why": "初期のガバナンス設計がパス依存的に後続の信頼構造を決定するため、導入初期段階でバイアス検出と説明責任の制度化が必要になる。"
+ },
  "institutions-and-economic-growth": {
   "at": "2026-10-01T09:54:34+00:00",
   "summary": "財産権保護や契約執行などの制度が起業家活動の生産性を左右し、それを通じて経済成長率を規定するという実証的連関を示す。",
@@ -5087,6 +5195,12 @@
   "title_en": "Interpretable Machine Learning",
   "why": "AIを意思決定に組み込む組織は、誤判断の特定やバイアス検出、説明責任の法的要請に応えるため解釈可能性を設計段階から組み込む必要がある。"
  },
+ "interpreter-dependent-meaning-construction": {
+  "at": "2026-11-30T21:39:32+00:00",
+  "summary": "記号やAIの出力は媒体に意味を内在させず、目的を持つ解釈者が能動的に構成する行為を経てはじめて意味を獲得するという、人間とAIに共通する構造的制約である。",
+  "title_en": "Interpreter-Dependent Meaning Construction",
+  "why": "AIの出力が文脈に整合していることを目的に基づく理解の証拠と誤認せず、誤りを検出・訂正できる設計を保つ必要がある。"
+ },
  "intra-occupational-polarization": {
   "at": "2026-11-26T21:46:04+00:00",
   "summary": "AI導入は職業全体を均質に高度化するのではなく、同一職業内部を高スキルの解釈的役割と技能侵食が進む手続的役割へ自己強化的に分裂させる。",
@@ -5206,6 +5320,12 @@
   "summary": "統治はルールの層だけでなく、何を対象とし何を正統とみなすかという不可視の認識的前提の層の上に成立し、その編成が誰の知を周縁化するかを決める。",
   "title_en": "Knowledge Substrate as Governance Premise",
   "why": "AIは知識の生産と媒介の方法を変えるため、前提層が誰にも問われないまま固定されるリスクが高まる。"
+ },
+ "labor-task-substitution-matrix": {
+  "at": "2026-11-30T21:39:32+00:00",
+  "summary": "職種を細粒度のタスクに分解し、各タスクがAIによって代替・補完・新規創出のいずれの経路を辿るかを体系的に評価する労働経済学的フレームワークである。",
+  "title_en": "Labor-Task Substitution Matrix",
+  "why": "組織は職種単位の廃止や温存ではなく、タスク粒度での人的配置とスキル要件の再設計を行う必要がある。"
  },
  "laws-and-ethical-principles": {
   "at": "2026-10-01T09:55:51+00:00",
@@ -5632,6 +5752,12 @@
   "summary": "LLMの能力創発を、パラメータ更新を衝突とエネルギー遷移に見立てた物理モデルで説明し、正確で集中した更新のみが新たな安定状態への励起を起こすと論じる。",
   "title_en": "Microscopic Dynamics of Intelligence Emergence",
   "why": "学習中の大半の更新は消滅し能力獲得に寄与しないため、創発の予測や制御を狙う運用には注意が必要。"
+ },
+ "mixed-initiative-orchestration": {
+  "at": "2026-11-30T21:39:49+00:00",
+  "summary": "タスクごと・瞬間ごとに人間とAIが信頼度などに応じて主導権を動的に交換し、自律性と制御のバランスを最適化する設計パターンだ。",
+  "title_en": "Mixed-Initiative Orchestration",
+  "why": "自動化か手動かの二択を捨て、信頼度に基づく交換ルールと透明性の設計を運用に組み込む必要がある。"
  },
  "mixed-initiative-visual-analytics": {
   "at": "2026-10-01T09:57:51+00:00",
@@ -6419,6 +6545,12 @@
   "title_en": "Post-COVID Neurocognitive Autoimmune Dysfunction",
   "why": ""
  },
+ "power-knowledge-asymmetry-mapping": {
+  "at": "2026-11-30T21:39:49+00:00",
+  "summary": "AIが一見中立に見える判断基準の中に特定の知識体系と利益構造を内包していることを可視化し、誰の知識と利益が優先されているかを分析する批判的枠組みだ。",
+  "title_en": "Power-Knowledge Asymmetry Mapping",
+  "why": "技術的性能だけでなく、複数の知識体系を統合する設計戦略と説明責任の仕組みを組み込む必要がある。"
+ },
  "power-wisdom-virtue-hierarchy": {
   "at": "2026-10-01T10:01:19+00:00",
   "summary": "文明の持続には力・知恵・美徳という不動の階層が必要であり、土台の力や知恵を軽視し美徳のみを優先する構造は崩壊の脆弱性を生むと論じる理論である。",
@@ -6436,6 +6568,12 @@
   "summary": "判断から実行まで時間差がある行為では、判断根拠となった前提条件を明示記録し、その変化が判断を無効化するかだけを選択的に再検証する原理が必要である。",
   "title_en": "Precondition-Recorded Selective Revalidation",
   "why": "長時間稼働するAIエージェントの設計では、過剰な再検証と無効判断の実行という二択を避けるため前提の外部記録化が不可欠となる。"
+ },
+ "predictive-agency": {
+  "at": "2026-11-30T21:39:49+00:00",
+  "summary": "知性を環境の予測モデルを構築し予測誤差を最小化しながら行動を生成する能力として捉え、生物とAIに共通する適応的意思決定の核心を説明する枠組みだ。",
+  "title_en": "Predictive Agency",
+  "why": ""
  },
  "predictive-coding": {
   "at": "2026-10-01T10:01:19+00:00",
@@ -6833,6 +6971,12 @@
   "title_en": "Resilience Through Redundancy",
   "why": "人間とAIの両方に単一依存する設計は障害時に全体が止まるため、相互補完的な冗長構成が必要になる。"
  },
+ "resilient-sociotechnical-design": {
+  "at": "2026-11-30T21:39:49+00:00",
+  "summary": "問題発生後に原因を排除するSafety I型ではなく、組織・技術・人間・制度の全層で継続的に学習・調整し適応し続けるSafety II型の設計論だ。",
+  "title_en": "Resilient Sociotechnical Design",
+  "why": "単一レイヤーの指標に依存せず、技術・組織・社会・制度の各層から並行して信号を取り込む多層フィードバック構造が必要になる。"
+ },
  "resonance-logic-model": {
   "at": "2026-10-01T10:03:04+00:00",
   "summary": "共鳴ロジックモデルは、提案者・挑戦者・探索者・観察者が弁証法的対話を反復し、永続的な記憶を蓄積しながら意思決定を洗練するマルチエージェント推論エンジンである。",
@@ -6892,6 +7036,12 @@
   "summary": "AIがタスク有界性を失い自律的主体となると既存の統制手段は前提ごと無効化するため、責任の帰属先を外側の不動点として固定する設計が必要になる。",
   "title_en": "Responsible Control Anchor under Agentic Autonomy",
   "why": "エージェントAIを導入する組織は能力拡張に連動させず、人間監督者の責任所在を構造的に固定しておくべきである。"
+ },
+ "reversible-capability-staged-deployment": {
+  "at": "2026-11-30T21:39:49+00:00",
+  "summary": "能力構築から拡大・停止・ロールバックまでの段階間を自由に往復できる構造を持たせることで、不可逆的失敗や測定誤差のリスクを管理する導入ガバナンス原理だ。",
+  "title_en": "Reversible Capability-Staged Deployment",
+  "why": "安全性に関わる必須制約とソフトな性能目標を分離し、ロールバックを例外でなく通常の運用経路として最初から設計に組み込む必要がある。"
  },
  "reversible-hold-dominance-in-value-alignment": {
   "at": "2026-10-21T21:20:28+00:00",
@@ -7000,6 +7150,12 @@
   "summary": "安定性と適応性、透明性と安全性など自律システムに繰り返し現れる相反関係は解消できず、規模や主体を問わず制約下での調停設計が求められる。",
   "title_en": "Scale-Invariant Tradeoffs in Autonomous Systems",
   "why": "AI導入組織はトレードオフを隠さず、どの軸で何を犠牲にするかを制約として仕様に明示する必要がある。"
+ },
+ "scaling-law-organizational-analogy": {
+  "at": "2026-11-30T21:39:49+00:00",
+  "summary": "深層学習のスケーリング則が示す規模と性能の予測可能な関係を、組織規模・情報フロー・意思決定コストの関係に拡張して読み解く分析枠組みだ。",
+  "title_en": "Scaling Law Organizational Analogy",
+  "why": "規模拡大に伴う認知的ボトルネックや調整コストの増加を見越し、情報処理と知識変換の効率性を基準に組織構造を設計する必要がある。"
  },
  "scarcity-and-reactive-resource-allocation": {
   "at": "2026-10-01T10:03:40+00:00",
@@ -7354,6 +7510,12 @@
   "summary": "人間とAIの関係は固定的なシステムでなく、使用・学習・適応を通じて絶えず再構成される動的な関係性パターンとして捉えるべきだ。",
   "title_en": "Sociotechnical Assemblage",
   "why": "AIシステムを設計する組織は、完成形の導入でなく継続的な適応と相互学習の仕組みを前提に設計する必要がある。"
+ },
+ "sociotechnical-coevolution": {
+  "at": "2026-11-30T21:39:49+00:00",
+  "summary": "技術と社会制度がニッチ・レジーム・ランドスケープの多層で相互に構成し合いながら進化していく、一方向ではない共進化プロセスを捉える理論枠組みだ。",
+  "title_en": "Sociotechnical Coevolution",
+  "why": "AI導入の初期段階でのデータガバナンスや協働モデルの制度選択が後続の経路を規定するため、技術と制度を同時に設計する必要がある。"
  },
  "sociotechnical-configuration-of-ai": {
   "at": "2026-10-01T10:05:18+00:00",
@@ -7792,6 +7954,12 @@
   "summary": "AI導入が仕様を満たし技術的に成功しても、サイロ化や抵抗、進歩のシグナリング機能により事業価値が実現しない「ゾンビAI投資」が生じる。",
   "title_en": "Technical Success-Value Realization Gap",
   "why": "組織は導入完了や性能達成を成功と見なさず、業務統合・抵抗対応・戦略整合まで含めて価値実現を検証する必要がある。"
+ },
+ "techno-institutional-transition-analysis": {
+  "at": "2026-11-30T21:39:49+00:00",
+  "summary": "AIのような技術革新が既存の法制度・規制・組織文化と双方向に相互変形しながら移行していく過程を、ニッチ・レジーム・ランドスケープの三層で分析する枠組みだ。",
+  "title_en": "Techno-Institutional Transition Analysis",
+  "why": "技術性能だけでなく保護された実験空間の設置やロックイン回避戦略など制度側の同時構築が求められる。"
  },
  "technological-determinism-resistance": {
   "at": "2026-10-01T10:06:57+00:00",

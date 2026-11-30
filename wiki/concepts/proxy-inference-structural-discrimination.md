@@ -91,3 +91,8 @@ AI Nativeな社会設計では、意思決定や業務の多くがAIによって
    File: raw/papers/accounting/artificial-intelligence-in-tax-administration.md
 4. Shaping Trustworthy Generative AI: Ethical Principles and Governance Frameworks — Akhilesh Das (2026)
    File: raw/papers/ai_governance/shaping-trustworthy-generative-ai-ethical-principles-and-governance-frameworks.md
+
+## 追加ソース（2026-12-01）
+
+* **タイトル**: When uncertainty quantification fails: structural vulnerabilities and corrections for selective prediction under clinical class imbalance (2026)
+  **ファイルパス**: `raw/papers/international_business/when-uncertainty-quantification-fails-structural-vulnerabilities-and-corrections.md`

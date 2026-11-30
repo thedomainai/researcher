@@ -107,3 +107,10 @@ NexusForumのロードマップは、AI・HPC・クラウド・エッジなど�
 
 * **タイトル**: Institutional Readiness before Artificial Intelligence: A Governance Framework for AI-Assisted Judicial Reform in Pakistan (2026)
   **ファイルパス**: `raw/papers/ai_governance/institutional-readiness-before-artificial-intelligence-a-governance-framework-fo.md`
+
+## 追加ソース（2026-12-01）
+
+* **タイトル**: AI Governance Maturity and Enterprise Adoption of Agentic AI: Evidence from a Mixed-Methods Study (2026)
+  **ファイルパス**: `raw/papers/innovation_management/ai-governance-maturity-and-enterprise-adoption-of-agentic-ai-evidence-from-a-mix.md`
+* **タイトル**: Preparing Organizations for the AI Era: Organizational Readiness, Capability Building, Digital Transformation, and Business Performance (2026)
+  **ファイルパス**: `raw/papers/innovation_management/preparing-organizations-for-the-ai-era-organizational-readiness-capability-build.md`

@@ -93,3 +93,8 @@ Dindler ら（2026）は、PDアプローチがAIのユートピアとディス�
 ---
 
 > **編集上の注記**：本記事は2026年時点の研究成果に基づいて執筆されており、引用論文はいずれも被引用数0の新興研究である。特にSalucco & Z-Prime Gemini（2026）はGoogleを名指しで批判する主張を含む一次資料であり、その内容は著者の見解を反映するものである。記事の客観性維持のため、該当箇所は事例分析として整理した。
+
+## 追加ソース（2026-12-01）
+
+* **タイトル**: Responsible AI in human resource management: a sustainable framework for employee trust and organisational performance (2026)
+  **ファイルパス**: `raw/papers/human_resource_management/responsible-ai-in-human-resource-management-a-sustainable-framework-for-employee.md`

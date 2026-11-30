@@ -82,3 +82,8 @@ Nnajiらは、SolarWinds、Log4Shell、XZ Utilsのバックドアなどを背景
    - File: raw/papers/operations_management/conclusion-and-recommendations.md
 5. AI-Driven Software Supply Chain Security and Risk Assessment — Samuel Okechukwu Nnaji, Christian Basil Omeh, Christabel Linda Uchenwa (2026)
    - File: raw/papers/operations_management/ai-driven-software-supply-chain-security-and-risk-assessment.md
+
+## 追加ソース（2026-12-01）
+
+* **タイトル**: AI in Long-Term Care: A Closed-Loop Sociotechnical Reliability Framework (2026)
+  **ファイルパス**: `raw/papers/information_systems/ai-in-long-term-care-a-closed-loop-sociotechnical-reliability-framework.md`
