@@ -1697,6 +1697,12 @@
   "title_en": "Balanced Scorecard and Strategy-Focused Organizations",
   "why": "AIを導入する組織も技術導入自体を目的化せず、戦略マップで因果関係を明示し全階層に浸透させる仕組みが必要になる。"
  },
+ "baryon-acoustic-oscillation-large-scale-structure": {
+  "at": "2026-12-01T21:39:12+00:00",
+  "summary": "初期宇宙の音波が銀河分布に刻んだBAOという標準ものさしを、赤方偏移歪みや重力レンズなど独立した複数の観測と組み合わせ、パラメータ間の縮退を解いて宇宙の膨張史を精密に決定する。",
+  "title_en": "Baryon Acoustic Oscillations and Large-Scale Structure",
+  "why": "単一の観測指標では解けないパラメータ間の依存関係を、独立した複数の手法の組み合わせで解消する設計は、AI評価における多角的検証にも通じる発想である。"
+ },
  "basic-psychological-needs-and-extrinsic-reward-crowding-out": {
   "at": "2026-10-01T09:41:55+00:00",
   "summary": "学習や行動の成果は手法の形式ではなく自律性・有能感・関係性という心理欲求の充足度で決まり、外的報酬は内発的動機を侵食する。",
@@ -2050,6 +2056,12 @@
   "summary": "自律エージェントの安全性は個々の技術性能ではなく、知覚から行動・監視を循環させる閉ループ構造とモジュール性、継続的学習、説明責任の組み合わせで決まる。",
   "title_en": "Closed-Loop Safety and Governance of Autonomous Agents",
   "why": "自律AIを運用する組織は安全対策を後付けの規制ではなく閉ループ構造そのものに設計段階で組み込む必要がある。"
+ },
+ "cmb-precision-cosmology": {
+  "at": "2026-12-01T21:39:12+00:00",
+  "summary": "CMBの温度ゆらぎと分極を精密測定することで宇宙の基本パラメータを誤差数%以下で決定し、宇宙が熱い初期状態から始まったという標準模型ΛCDMを実証した。",
+  "title_en": "Cosmic Microwave Background and Precision Cosmology",
+  "why": "独立した複数の手法が一致して初めて結果を信頼できるという構図は、AI評価を単一指標に頼らない設計にする発想につながる。"
  },
  "co-constitution-of-technology-and-social-meaning-across-arenas": {
   "at": "2026-10-01T09:42:29+00:00",
@@ -2608,6 +2620,24 @@
   "summary": "ジェンセンは意思決定に単一の目的関数が必要だとし、総市場価値の最大化こそが社会的福祉を高め、ステークホルダー論は説明責任を曖昧にすると論じる。",
   "title_en": "Value Maximization vs Stakeholder Theory",
   "why": ""
+ },
+ "cosmic-inflation": {
+  "at": "2026-12-01T21:39:12+00:00",
+  "summary": "誕生直後の宇宙が指数関数的に膨張したと仮定することで、地平線問題と平坦性問題という二つの難問を特別な初期条件なしに解決する理論的機構である。",
+  "title_en": "Cosmic Inflation Theory",
+  "why": "単一の理論機構で複数の難問を同時に解消できても、提唱者自身が欠陥を認めている点は、モデルの限界を明示する設計の姿勢に通じる。"
+ },
+ "cosmological-constant-dark-energy-acceleration": {
+  "at": "2026-12-01T21:39:12+00:00",
+  "summary": "宇宙項という理論上の仮定が、Ia型超新星を標準光源とする独立した二つの観測チームによって約80年後に宇宙加速膨張として実証され、理論と観測の往復による発見を例証する。",
+  "title_en": "Cosmological Constant and Dark Energy Acceleration",
+  "why": "独立した複数チームの一致は結果の信頼性を高める一方、補正方法自体の系統誤差は残るという教訓は、AIモデルの検証設計にも当てはまる。"
+ },
+ "cosmological-constant-problem": {
+  "at": "2026-12-01T21:39:12+00:00",
+  "summary": "場の量子論が予測する真空エネルギーの理論値と、観測される宇宙定数の値が最大120桁も食い違うという、現代物理学最大級の未解決問題を整理した。",
+  "title_en": "Cosmological Constant Problem",
+  "why": "理論的に計算可能な値と実際に観測・制約される値との間に大きな隔たりが残るという構図は、AIモデルの予測と実運用結果の検証にも通じる問いを示す。"
  },
  "cost-collapse-of-cognitive-effort-and-capacity-preservation-design": {
   "at": "2026-10-01T09:44:59+00:00",
@@ -3863,6 +3893,12 @@
   "title_en": "Fair Use in AI Training",
   "why": "AIを開発する組織にとって、学習データの著作権リスクは法域の柔軟性次第で大きく異なり、法制度の整備がAI開発可否を左右する。"
  },
+ "false-vacuum-decay": {
+  "at": "2026-12-01T21:39:12+00:00",
+  "summary": "量子トンネル効果によってエネルギー的に不安定な偽の真空状態が、気泡核形成を通じてより安定な真の真空へ不可逆に転移する過程を、崩壊確率として初めて系統的に計算する枠組みを示した。",
+  "title_en": "False Vacuum Decay",
+  "why": "単純化された設定では解析的に解けるが、より複雑な現実の設定では計算が困難になるという限界は、モデルの適用範囲を見極める上での教訓となる。"
+ },
  "federated-governance-model": {
   "at": "2026-11-30T21:39:32+00:00",
   "summary": "各組織単位がプライバシーと自律性を保ちながら独立してAI倫理を実装し、共通の価値基準を超組織的に調和させる分散型ガバナンス設計である。",
@@ -4480,6 +4516,12 @@
   "summary": "AIシステムが人間の実質的な監視や異議申し立てを構造的に妨げるインタラクション設計の問題を分析する概念である。",
   "title_en": "Hostile Interaction Design",
   "why": "AI導入時は人間の監視を形骸化させない、実質的な介入手段を設計に組み込む必要がある。"
+ },
+ "hubble-constant-tension": {
+  "at": "2026-12-01T21:39:12+00:00",
+  "summary": "ハッブル定数を測る近傍観測の距離梯子法と宇宙初期由来のCMB・BAO法という独立した二つの経路の値が、精度向上を重ねても一致せず、標準模型の見落としか未知の系統誤差を問う論点になっている。",
+  "title_en": "Hubble Constant Tension",
+  "why": "逐次的な校正の各段階で誤差が次の段階に伝播する構造は、複数工程を連鎖させるAIパイプラインの誤差管理にも当てはまる教訓である。"
  },
  "human-ai-advice-taking-behavior": {
   "at": "2026-10-01T09:52:33+00:00",
@@ -5753,6 +5795,12 @@
   "title_en": "Microscopic Dynamics of Intelligence Emergence",
   "why": "学習中の大半の更新は消滅し能力獲得に寄与しないため、創発の予測や制御を狙う運用には注意が必要。"
  },
+ "missing-satellites-problem": {
+  "at": "2026-12-01T21:39:12+00:00",
+  "summary": "冷たい暗黒物質モデルが予測する銀河系周りの小さな衛星銀河の数が、実際の観測数を大きく上回るという不一致を示し、理論の誤りか観測の検出限界かが未解決の問いとして残る。",
+  "title_en": "Missing Satellites Problem",
+  "why": "モデルの予測と観測結果の不一致が、理論自体の誤りか検出限界によるものかを区別しにくいという論点は、AIシステムの不具合診断にも通じる。"
+ },
  "mixed-initiative-orchestration": {
   "at": "2026-11-30T21:39:49+00:00",
   "summary": "タスクごと・瞬間ごとに人間とAIが信頼度などに応じて主導権を動的に交換し、自律性と制御のバランスを最適化する設計パターンだ。",
@@ -6082,6 +6130,12 @@
   "summary": "大うつ病性障害の治療における心理療法やケタミン等の神経可塑性変化と、疾患バイオマーカー研究が精神疾患の生物学的基盤解明と診断・治療の個別化に資する。",
   "title_en": "Neuroscience and Mental Health",
   "why": ""
+ },
+ "nfw-dark-matter-halo-profile": {
+  "at": "2026-12-01T21:39:12+00:00",
+  "summary": "高解像度N体シミュレーションによって、質量や宇宙論パラメータに関わらず暗黒物質ハローの密度分布が同一の関数形(NFWプロファイル)に従うという普遍性が示された。",
+  "title_en": "NFW Dark Matter Halo Profile",
+  "why": "多様な初期条件が単純な力学過程を通じて少数のパラメータに圧縮されるという構図は、複雑な入力を要約するAI設計にも通じる。"
  },
  "niche-construction": {
   "at": "2026-10-01T09:59:07+00:00",

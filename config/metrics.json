@@ -588,6 +588,11 @@
     "Organic Search": 2
    },
    "pv": 5,
+   "sc": {
+    "clicks": 0,
+    "impressions": 0,
+    "position": 0
+   },
    "sessions": 6,
    "users": 5
   },
@@ -598,6 +603,15 @@
    "pv": 1,
    "sessions": 1,
    "users": 1
+  },
+  "2026-11-30": {
+   "channels": {
+    "AI Assistant": 6,
+    "Organic Search": 3
+   },
+   "pv": 9,
+   "sessions": 5,
+   "users": 5
   }
  },
  "sitemaps": [
@@ -616,15 +630,23 @@
    8
   ],
   [
+   "/researcher/",
+   8
+  ],
+  [
+   "/researcher/concepts/absorption-capacity-bottleneck-saturation/",
+   8
+  ],
+  [
    "/researcher/concepts/mne-multiple-embeddedness/",
    8
   ],
   [
-   "/researcher/",
-   7
+   "/graph/",
+   4
   ],
   [
-   "/graph/",
+   "/researcher/concepts/ecological-resilience-and-stability/",
    4
   ],
   [
@@ -632,12 +654,8 @@
    4
   ],
   [
-   "/researcher/concepts/absorption-capacity-bottleneck-saturation/",
-   3
-  ],
-  [
-   "/researcher/concepts/ecological-resilience-and-stability/",
-   3
+   "/researcher/concepts/absorptive-capacity/",
+   2
   ],
   [
    "/researcher/concepts/cultural-dimensions-framework/",
@@ -646,11 +664,7 @@
   [
    "/researcher/concepts/feedback-loops-system-dynamics/",
    2
-  ],
-  [
-   "/researcher/concepts/gene-set-variation-analysis/",
-   2
   ]
  ],
- "updated": "2026-11-30T07:21:56"
+ "updated": "2026-12-01T06:40:09"
 }

@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-01T06:38:31.650993",
+  "generated_at": "2026-12-02T06:37:29.081916",
   "summary": {
-    "articles_scanned": 1414,
-    "nodes": 3684,
-    "resolved_nodes": 1414,
+    "articles_scanned": 1423,
+    "nodes": 3693,
+    "resolved_nodes": 1423,
     "unresolved_nodes": 2270,
-    "edges": 6969,
-    "resolved_edges": 4009,
+    "edges": 6981,
+    "resolved_edges": 4021,
     "unresolved_edges": 2960,
-    "link_mentions": 7317,
-    "valid_source_refs": 2601,
-    "invalid_source_refs": 117,
-    "isolated_concepts": 105
+    "link_mentions": 7330,
+    "valid_source_refs": 2631,
+    "invalid_source_refs": 130,
+    "isolated_concepts": 106
   },
   "nodes": [
     {
@@ -11503,6 +11503,34 @@
       "degree": 5
     },
     {
+      "id": "hubble-constant-tension",
+      "slug": "hubble-constant-tension",
+      "label": "ハッブル定数の緊張問題",
+      "title": "ハッブル定数の緊張問題",
+      "title_ja": "ハッブル定数の緊張問題",
+      "title_en": "Hubble Constant Tension",
+      "tier": null,
+      "description": "セファイド-超新星による局所的距離梯子測定と、CMBやBAOなど初期宇宙由来の推定から導かれる宇宙膨張率H0の間に統計的に有意な不一致が存在する問題",
+      "related_domains": [],
+      "key_sources": [],
+      "file": "concepts/hubble-constant-tension.md",
+      "kind": "concept",
+      "resolved": true,
+      "aliases": [
+        "Hubble Constant Tension",
+        "hubble-constant-tension",
+        "ハッブル定数の緊張問題",
+        "ハッブル定数の緊張問題 (Hubble Constant Tension)",
+        "ハッブル定数の緊張問題(Hubble Constant Tension)",
+        "ハッブル定数の緊張問題（Hubble Constant Tension）"
+      ],
+      "article_exists": true,
+      "metadata_source": "concepts.json",
+      "inbound_count": 0,
+      "outbound_count": 3,
+      "degree": 3
+    },
+    {
       "id": "ai-in-hardware-synthesis",
       "slug": "ai-in-hardware-synthesis",
       "label": "ハードウェア合成におけるAIの活用",
@@ -11585,6 +11613,34 @@
       "inbound_count": 0,
       "outbound_count": 5,
       "degree": 5
+    },
+    {
+      "id": "baryon-acoustic-oscillation-large-scale-structure",
+      "slug": "baryon-acoustic-oscillation-large-scale-structure",
+      "label": "バリオン音響振動と大規模構造による宇宙論的制約",
+      "title": "バリオン音響振動と大規模構造による宇宙論的制約",
+      "title_ja": "バリオン音響振動と大規模構造による宇宙論的制約",
+      "title_en": "Baryon Acoustic Oscillations and Large-Scale Structure Cosmological Constraints",
+      "tier": null,
+      "description": "初期宇宙の音響振動が刻んだ標準ものさしと銀河・物質分布の統計的性質を用い、複数の独立プローブを組み合わせて宇宙膨張史とパラメータ縮退を解く観測的枠組み",
+      "related_domains": [],
+      "key_sources": [],
+      "file": "concepts/baryon-acoustic-oscillation-large-scale-structure.md",
+      "kind": "concept",
+      "resolved": true,
+      "aliases": [
+        "Baryon Acoustic Oscillations and Large-Scale Structure Cosmological Constraints",
+        "baryon-acoustic-oscillation-large-scale-structure",
+        "バリオン音響振動と大規模構造による宇宙論的制約",
+        "バリオン音響振動と大規模構造による宇宙論的制約 (Baryon Acoustic Oscillations and Large-Scale Structure Cosmological Constraints)",
+        "バリオン音響振動と大規模構造による宇宙論的制約(Baryon Acoustic Oscillations and Large-Scale Structure Cosmological Constraints)",
+        "バリオン音響振動と大規模構造による宇宙論的制約（Baryon Acoustic Oscillations and Large-Scale Structure Cosmological Constraints）"
+      ],
+      "article_exists": true,
+      "metadata_source": "concepts.json",
+      "inbound_count": 3,
+      "outbound_count": 1,
+      "degree": 4
     },
     {
       "id": "virtual-influencer-anthropomorphism",
@@ -17199,6 +17255,34 @@
       "degree": 15
     },
     {
+      "id": "false-vacuum-decay",
+      "slug": "false-vacuum-decay",
+      "label": "偽真空の崩壊",
+      "title": "偽真空の崩壊",
+      "title_ja": "偽真空の崩壊",
+      "title_en": "False Vacuum Decay",
+      "tier": null,
+      "description": "量子トンネル効果による気泡核形成を介して、偽真空状態が真の真空状態へ転移する半古典的機構とその崩壊率の系統的計算",
+      "related_domains": [],
+      "key_sources": [],
+      "file": "concepts/false-vacuum-decay.md",
+      "kind": "concept",
+      "resolved": true,
+      "aliases": [
+        "False Vacuum Decay",
+        "false-vacuum-decay",
+        "偽真空の崩壊",
+        "偽真空の崩壊 (False Vacuum Decay)",
+        "偽真空の崩壊(False Vacuum Decay)",
+        "偽真空の崩壊（False Vacuum Decay）"
+      ],
+      "article_exists": true,
+      "metadata_source": "concepts.json",
+      "inbound_count": 0,
+      "outbound_count": 0,
+      "degree": 0
+    },
+    {
       "id": "equitable-digital-health-framework",
       "slug": "equitable-digital-health-framework",
       "label": "公平なデジタルヘルス・フレームワーク",
@@ -21654,6 +21738,118 @@
       "inbound_count": 1,
       "outbound_count": 5,
       "degree": 6
+    },
+    {
+      "id": "cosmic-inflation",
+      "slug": "cosmic-inflation",
+      "label": "宇宙インフレーション理論",
+      "title": "宇宙インフレーション理論",
+      "title_ja": "宇宙インフレーション理論",
+      "title_en": "Cosmic Inflationary Theory",
+      "tier": null,
+      "description": "初期宇宙の急速な指数的膨張によって地平線問題と平坦性問題を解決する理論的機構",
+      "related_domains": [],
+      "key_sources": [],
+      "file": "concepts/cosmic-inflation.md",
+      "kind": "concept",
+      "resolved": true,
+      "aliases": [
+        "Cosmic Inflationary Theory",
+        "cosmic-inflation",
+        "宇宙インフレーション理論",
+        "宇宙インフレーション理論 (Cosmic Inflationary Theory)",
+        "宇宙インフレーション理論(Cosmic Inflationary Theory)",
+        "宇宙インフレーション理論（Cosmic Inflationary Theory）"
+      ],
+      "article_exists": true,
+      "metadata_source": "concepts.json",
+      "inbound_count": 1,
+      "outbound_count": 3,
+      "degree": 4
+    },
+    {
+      "id": "cmb-precision-cosmology",
+      "slug": "cmb-precision-cosmology",
+      "label": "宇宙マイクロ波背景放射と精密宇宙論パラメータ決定",
+      "title": "宇宙マイクロ波背景放射と精密宇宙論パラメータ決定",
+      "title_ja": "宇宙マイクロ波背景放射と精密宇宙論パラメータ決定",
+      "title_en": "Cosmic Microwave Background and Precision Cosmological Parameter Determination",
+      "tier": null,
+      "description": "宇宙の残光放射であるCMBの発見と、その温度・分極異方性の精密観測により、ΛCDM宇宙模型の基本パラメータが高精度に決定された",
+      "related_domains": [],
+      "key_sources": [],
+      "file": "concepts/cmb-precision-cosmology.md",
+      "kind": "concept",
+      "resolved": true,
+      "aliases": [
+        "Cosmic Microwave Background and Precision Cosmological Parameter Determination",
+        "cmb-precision-cosmology",
+        "宇宙マイクロ波背景放射と精密宇宙論パラメータ決定",
+        "宇宙マイクロ波背景放射と精密宇宙論パラメータ決定 (Cosmic Microwave Background and Precision Cosmological Parameter Determination)",
+        "宇宙マイクロ波背景放射と精密宇宙論パラメータ決定(Cosmic Microwave Background and Precision Cosmological Parameter Determination)",
+        "宇宙マイクロ波背景放射と精密宇宙論パラメータ決定（Cosmic Microwave Background and Precision Cosmological Parameter Determination）"
+      ],
+      "article_exists": true,
+      "metadata_source": "concepts.json",
+      "inbound_count": 4,
+      "outbound_count": 0,
+      "degree": 4
+    },
+    {
+      "id": "cosmological-constant-dark-energy-acceleration",
+      "slug": "cosmological-constant-dark-energy-acceleration",
+      "label": "宇宙定数と暗黒エネルギーによる宇宙加速膨張",
+      "title": "宇宙定数と暗黒エネルギーによる宇宙加速膨張",
+      "title_ja": "宇宙定数と暗黒エネルギーによる宇宙加速膨張",
+      "title_en": "Cosmological Constant and Dark Energy-Driven Cosmic Acceleration",
+      "tier": null,
+      "description": "一般相対論への宇宙項導入という理論的起源から、Ia型超新星観測によるその実証（宇宙の加速膨張の発見）に至る理論と観測の系譜",
+      "related_domains": [],
+      "key_sources": [],
+      "file": "concepts/cosmological-constant-dark-energy-acceleration.md",
+      "kind": "concept",
+      "resolved": true,
+      "aliases": [
+        "Cosmological Constant and Dark Energy-Driven Cosmic Acceleration",
+        "cosmological-constant-dark-energy-acceleration",
+        "宇宙定数と暗黒エネルギーによる宇宙加速膨張",
+        "宇宙定数と暗黒エネルギーによる宇宙加速膨張 (Cosmological Constant and Dark Energy-Driven Cosmic Acceleration)",
+        "宇宙定数と暗黒エネルギーによる宇宙加速膨張(Cosmological Constant and Dark Energy-Driven Cosmic Acceleration)",
+        "宇宙定数と暗黒エネルギーによる宇宙加速膨張（Cosmological Constant and Dark Energy-Driven Cosmic Acceleration）"
+      ],
+      "article_exists": true,
+      "metadata_source": "concepts.json",
+      "inbound_count": 3,
+      "outbound_count": 0,
+      "degree": 3
+    },
+    {
+      "id": "cosmological-constant-problem",
+      "slug": "cosmological-constant-problem",
+      "label": "宇宙定数問題",
+      "title": "宇宙定数問題",
+      "title_ja": "宇宙定数問題",
+      "title_en": "The Cosmological Constant Problem",
+      "tier": null,
+      "description": "素粒子物理学的な真空エネルギーの理論予測値が観測される宇宙定数と120桁程度異なるという、場の量子論と重力理論の間の未解決の整合性問題",
+      "related_domains": [],
+      "key_sources": [],
+      "file": "concepts/cosmological-constant-problem.md",
+      "kind": "concept",
+      "resolved": true,
+      "aliases": [
+        "The Cosmological Constant Problem",
+        "cosmological-constant-problem",
+        "宇宙定数問題",
+        "宇宙定数問題 (The Cosmological Constant Problem)",
+        "宇宙定数問題(The Cosmological Constant Problem)",
+        "宇宙定数問題（The Cosmological Constant Problem）"
+      ],
+      "article_exists": true,
+      "metadata_source": "concepts.json",
+      "inbound_count": 0,
+      "outbound_count": 1,
+      "degree": 1
     },
     {
       "id": "safety-critical-ai",
@@ -26459,6 +26655,42 @@
       "inbound_count": 3,
       "outbound_count": 4,
       "degree": 7
+    },
+    {
+      "id": "nfw-dark-matter-halo-profile",
+      "slug": "nfw-dark-matter-halo-profile",
+      "label": "暗黒物質ハローの普遍的密度プロファイル（NFWプロファイル）",
+      "title": "暗黒物質ハローの普遍的密度プロファイル（NFWプロファイル）",
+      "title_ja": "暗黒物質ハローの普遍的密度プロファイル（NFWプロファイル）",
+      "title_en": "Universal Dark Matter Halo Density Profile (NFW Profile)",
+      "tier": null,
+      "description": "階層的構造形成のN体シミュレーションから導かれる、質量に依らず普遍的な形を持つ暗黒物質ハローの密度分布則",
+      "related_domains": [],
+      "key_sources": [],
+      "file": "concepts/nfw-dark-matter-halo-profile.md",
+      "kind": "concept",
+      "resolved": true,
+      "aliases": [
+        "NFW Profile",
+        "NFWプロファイル",
+        "Universal Dark Matter Halo Density Profile",
+        "Universal Dark Matter Halo Density Profile (NFW Profile",
+        "Universal Dark Matter Halo Density Profile (NFW Profile)",
+        "nfw-dark-matter-halo-profile",
+        "暗黒物質ハローの普遍的密度プロファイル",
+        "暗黒物質ハローの普遍的密度プロファイル )",
+        "暗黒物質ハローの普遍的密度プロファイル(NFWプロファイル)",
+        "暗黒物質ハローの普遍的密度プロファイル(NFWプロファイル) (Universal Dark Matter Halo Density Profile (NFW Profile))",
+        "暗黒物質ハローの普遍的密度プロファイル(NFWプロファイル)(Universal Dark Matter Halo Density Profile (NFW Profile))",
+        "暗黒物質ハローの普遍的密度プロファイル（NFWプロファイル）",
+        "暗黒物質ハローの普遍的密度プロファイル（NFWプロファイル） (Universal Dark Matter Halo Density Profile (NFW Profile))",
+        "暗黒物質ハローの普遍的密度プロファイル（NFWプロファイル）（Universal Dark Matter Halo Density Profile (NFW Profile)）"
+      ],
+      "article_exists": true,
+      "metadata_source": "concepts.json",
+      "inbound_count": 1,
+      "outbound_count": 3,
+      "degree": 4
     },
     {
       "id": "tacit-knowledge-externalization-and-dynamic-capability-formation",
@@ -34659,6 +34891,34 @@
       "inbound_count": 1,
       "outbound_count": 4,
       "degree": 5
+    },
+    {
+      "id": "missing-satellites-problem",
+      "slug": "missing-satellites-problem",
+      "label": "衛星銀河欠損問題",
+      "title": "衛星銀河欠損問題",
+      "title_ja": "衛星銀河欠損問題",
+      "title_en": "Missing Satellites Problem",
+      "tier": null,
+      "description": "冷たい暗黒物質モデルが予測する銀河系サイズハロー内のサブハロー数が、観測される衛星銀河数を大幅に上回るという小スケール構造問題",
+      "related_domains": [],
+      "key_sources": [],
+      "file": "concepts/missing-satellites-problem.md",
+      "kind": "concept",
+      "resolved": true,
+      "aliases": [
+        "Missing Satellites Problem",
+        "missing-satellites-problem",
+        "衛星銀河欠損問題",
+        "衛星銀河欠損問題 (Missing Satellites Problem)",
+        "衛星銀河欠損問題(Missing Satellites Problem)",
+        "衛星銀河欠損問題（Missing Satellites Problem）"
+      ],
+      "article_exists": true,
+      "metadata_source": "concepts.json",
+      "inbound_count": 0,
+      "outbound_count": 1,
+      "degree": 1
     },
     {
       "id": "impulsivity-measurement-and-prediction",
@@ -126765,6 +127025,37 @@
       ]
     },
     {
+      "id": "baryon-acoustic-oscillation-large-scale-structure->cmb-precision-cosmology",
+      "source": "baryon-acoustic-oscillation-large-scale-structure",
+      "target": "cmb-precision-cosmology",
+      "source_label": "バリオン音響振動と大規模構造による宇宙論的制約",
+      "target_label": "宇宙マイクロ波背景放射と精密宇宙論パラメータ決定",
+      "source_file": "concepts/baryon-acoustic-oscillation-large-scale-structure.md",
+      "target_file": "concepts/cmb-precision-cosmology.md",
+      "relation": "wikilink",
+      "resolved": true,
+      "weight": 1,
+      "raw_targets": [
+        "cmb-precision-cosmology"
+      ],
+      "display_labels": [
+        "cmb-precision-cosmology"
+      ],
+      "mentions": [
+        {
+          "raw_target": "cmb-precision-cosmology",
+          "label": "cmb-precision-cosmology",
+          "section": "関連概念",
+          "line": 29,
+          "resolved_via": "slug"
+        }
+      ],
+      "ambiguous": false,
+      "candidates": [
+        "cmb-precision-cosmology"
+      ]
+    },
+    {
       "id": "basic-psychological-needs-and-extrinsic-reward-crowding-out->ai-psychological-effects-work",
       "source": "basic-psychological-needs-and-extrinsic-reward-crowding-out",
       "target": "ai-psychological-effects-work",
@@ -152031,6 +152322,137 @@
       ],
       "ambiguous": false,
       "candidates": []
+    },
+    {
+      "id": "cosmic-inflation->baryon-acoustic-oscillation-large-scale-structure",
+      "source": "cosmic-inflation",
+      "target": "baryon-acoustic-oscillation-large-scale-structure",
+      "source_label": "宇宙インフレーション理論",
+      "target_label": "バリオン音響振動と大規模構造による宇宙論的制約",
+      "source_file": "concepts/cosmic-inflation.md",
+      "target_file": "concepts/baryon-acoustic-oscillation-large-scale-structure.md",
+      "relation": "wikilink",
+      "resolved": true,
+      "weight": 1,
+      "raw_targets": [
+        "baryon-acoustic-oscillation-large-scale-structure"
+      ],
+      "display_labels": [
+        "baryon-acoustic-oscillation-large-scale-structure"
+      ],
+      "mentions": [
+        {
+          "raw_target": "baryon-acoustic-oscillation-large-scale-structure",
+          "label": "baryon-acoustic-oscillation-large-scale-structure",
+          "section": "関連概念",
+          "line": 29,
+          "resolved_via": "slug"
+        }
+      ],
+      "ambiguous": false,
+      "candidates": [
+        "baryon-acoustic-oscillation-large-scale-structure"
+      ]
+    },
+    {
+      "id": "cosmic-inflation->cmb-precision-cosmology",
+      "source": "cosmic-inflation",
+      "target": "cmb-precision-cosmology",
+      "source_label": "宇宙インフレーション理論",
+      "target_label": "宇宙マイクロ波背景放射と精密宇宙論パラメータ決定",
+      "source_file": "concepts/cosmic-inflation.md",
+      "target_file": "concepts/cmb-precision-cosmology.md",
+      "relation": "wikilink",
+      "resolved": true,
+      "weight": 1,
+      "raw_targets": [
+        "cmb-precision-cosmology"
+      ],
+      "display_labels": [
+        "cmb-precision-cosmology"
+      ],
+      "mentions": [
+        {
+          "raw_target": "cmb-precision-cosmology",
+          "label": "cmb-precision-cosmology",
+          "section": "関連概念",
+          "line": 29,
+          "resolved_via": "slug"
+        }
+      ],
+      "ambiguous": false,
+      "candidates": [
+        "cmb-precision-cosmology"
+      ]
+    },
+    {
+      "id": "cosmic-inflation->cosmological-constant-dark-energy-acceleration",
+      "source": "cosmic-inflation",
+      "target": "cosmological-constant-dark-energy-acceleration",
+      "source_label": "宇宙インフレーション理論",
+      "target_label": "宇宙定数と暗黒エネルギーによる宇宙加速膨張",
+      "source_file": "concepts/cosmic-inflation.md",
+      "target_file": "concepts/cosmological-constant-dark-energy-acceleration.md",
+      "relation": "wikilink",
+      "resolved": true,
+      "weight": 1,
+      "raw_targets": [
+        "cosmological-constant-dark-energy-acceleration"
+      ],
+      "display_labels": [
+        "cosmological-constant-dark-energy-acceleration"
+      ],
+      "mentions": [
+        {
+          "raw_target": "cosmological-constant-dark-energy-acceleration",
+          "label": "cosmological-constant-dark-energy-acceleration",
+          "section": "関連概念",
+          "line": 29,
+          "resolved_via": "slug"
+        }
+      ],
+      "ambiguous": false,
+      "candidates": [
+        "cosmological-constant-dark-energy-acceleration"
+      ]
+    },
+    {
+      "id": "cosmological-constant-problem->cosmological-constant-dark-energy-acceleration",
+      "source": "cosmological-constant-problem",
+      "target": "cosmological-constant-dark-energy-acceleration",
+      "source_label": "宇宙定数問題",
+      "target_label": "宇宙定数と暗黒エネルギーによる宇宙加速膨張",
+      "source_file": "concepts/cosmological-constant-problem.md",
+      "target_file": "concepts/cosmological-constant-dark-energy-acceleration.md",
+      "relation": "wikilink",
+      "resolved": true,
+      "weight": 2,
+      "raw_targets": [
+        "cosmological-constant-dark-energy-acceleration"
+      ],
+      "display_labels": [
+        "cosmological-constant-dark-energy-acceleration"
+      ],
+      "mentions": [
+        {
+          "raw_target": "cosmological-constant-dark-energy-acceleration",
+          "label": "cosmological-constant-dark-energy-acceleration",
+          "section": "意義と未解決の問い",
+          "line": 27,
+          "resolved_via": "slug"
+        },
+        {
+          "raw_target": "cosmological-constant-dark-energy-acceleration",
+          "label": "cosmological-constant-dark-energy-acceleration",
+          "section": "関連概念",
+          "line": 31,
+          "resolved_via": "slug"
+        }
+      ],
+      "ambiguous": false,
+      "candidates": [
+        "cosmological-constant-dark-energy-acceleration"
+      ]
     },
     {
       "id": "cost-collapse-of-cognitive-effort-and-capacity-preservation-design->ai-cognitive-offloading-paradox",
@@ -201214,6 +201636,99 @@
       ]
     },
     {
+      "id": "hubble-constant-tension->baryon-acoustic-oscillation-large-scale-structure",
+      "source": "hubble-constant-tension",
+      "target": "baryon-acoustic-oscillation-large-scale-structure",
+      "source_label": "ハッブル定数の緊張問題",
+      "target_label": "バリオン音響振動と大規模構造による宇宙論的制約",
+      "source_file": "concepts/hubble-constant-tension.md",
+      "target_file": "concepts/baryon-acoustic-oscillation-large-scale-structure.md",
+      "relation": "wikilink",
+      "resolved": true,
+      "weight": 1,
+      "raw_targets": [
+        "baryon-acoustic-oscillation-large-scale-structure"
+      ],
+      "display_labels": [
+        "baryon-acoustic-oscillation-large-scale-structure"
+      ],
+      "mentions": [
+        {
+          "raw_target": "baryon-acoustic-oscillation-large-scale-structure",
+          "label": "baryon-acoustic-oscillation-large-scale-structure",
+          "section": "関連概念",
+          "line": 26,
+          "resolved_via": "slug"
+        }
+      ],
+      "ambiguous": false,
+      "candidates": [
+        "baryon-acoustic-oscillation-large-scale-structure"
+      ]
+    },
+    {
+      "id": "hubble-constant-tension->cmb-precision-cosmology",
+      "source": "hubble-constant-tension",
+      "target": "cmb-precision-cosmology",
+      "source_label": "ハッブル定数の緊張問題",
+      "target_label": "宇宙マイクロ波背景放射と精密宇宙論パラメータ決定",
+      "source_file": "concepts/hubble-constant-tension.md",
+      "target_file": "concepts/cmb-precision-cosmology.md",
+      "relation": "wikilink",
+      "resolved": true,
+      "weight": 1,
+      "raw_targets": [
+        "cmb-precision-cosmology"
+      ],
+      "display_labels": [
+        "cmb-precision-cosmology"
+      ],
+      "mentions": [
+        {
+          "raw_target": "cmb-precision-cosmology",
+          "label": "cmb-precision-cosmology",
+          "section": "関連概念",
+          "line": 25,
+          "resolved_via": "slug"
+        }
+      ],
+      "ambiguous": false,
+      "candidates": [
+        "cmb-precision-cosmology"
+      ]
+    },
+    {
+      "id": "hubble-constant-tension->cosmological-constant-dark-energy-acceleration",
+      "source": "hubble-constant-tension",
+      "target": "cosmological-constant-dark-energy-acceleration",
+      "source_label": "ハッブル定数の緊張問題",
+      "target_label": "宇宙定数と暗黒エネルギーによる宇宙加速膨張",
+      "source_file": "concepts/hubble-constant-tension.md",
+      "target_file": "concepts/cosmological-constant-dark-energy-acceleration.md",
+      "relation": "wikilink",
+      "resolved": true,
+      "weight": 1,
+      "raw_targets": [
+        "cosmological-constant-dark-energy-acceleration"
+      ],
+      "display_labels": [
+        "cosmological-constant-dark-energy-acceleration"
+      ],
+      "mentions": [
+        {
+          "raw_target": "cosmological-constant-dark-energy-acceleration",
+          "label": "cosmological-constant-dark-energy-acceleration",
+          "section": "関連概念",
+          "line": 27,
+          "resolved_via": "slug"
+        }
+      ],
+      "ambiguous": false,
+      "candidates": [
+        "cosmological-constant-dark-energy-acceleration"
+      ]
+    },
+    {
       "id": "human-ai-advice-taking-behavior->human-ai-trust",
       "source": "human-ai-advice-taking-behavior",
       "target": "human-ai-trust",
@@ -231590,6 +232105,37 @@
       "candidates": []
     },
     {
+      "id": "missing-satellites-problem->nfw-dark-matter-halo-profile",
+      "source": "missing-satellites-problem",
+      "target": "nfw-dark-matter-halo-profile",
+      "source_label": "衛星銀河欠損問題",
+      "target_label": "暗黒物質ハローの普遍的密度プロファイル（NFWプロファイル）",
+      "source_file": "concepts/missing-satellites-problem.md",
+      "target_file": "concepts/nfw-dark-matter-halo-profile.md",
+      "relation": "wikilink",
+      "resolved": true,
+      "weight": 1,
+      "raw_targets": [
+        "nfw-dark-matter-halo-profile"
+      ],
+      "display_labels": [
+        "nfw-dark-matter-halo-profile"
+      ],
+      "mentions": [
+        {
+          "raw_target": "nfw-dark-matter-halo-profile",
+          "label": "nfw-dark-matter-halo-profile",
+          "section": "関連概念",
+          "line": 25,
+          "resolved_via": "slug"
+        }
+      ],
+      "ambiguous": false,
+      "candidates": [
+        "nfw-dark-matter-halo-profile"
+      ]
+    },
+    {
       "id": "mixed-initiative-orchestration->agentic-era-task-decomposition",
       "source": "mixed-initiative-orchestration",
       "target": "agentic-era-task-decomposition",
@@ -240131,6 +240677,99 @@
       "ambiguous": false,
       "candidates": [
         "neuroplasticity"
+      ]
+    },
+    {
+      "id": "nfw-dark-matter-halo-profile->baryon-acoustic-oscillation-large-scale-structure",
+      "source": "nfw-dark-matter-halo-profile",
+      "target": "baryon-acoustic-oscillation-large-scale-structure",
+      "source_label": "暗黒物質ハローの普遍的密度プロファイル（NFWプロファイル）",
+      "target_label": "バリオン音響振動と大規模構造による宇宙論的制約",
+      "source_file": "concepts/nfw-dark-matter-halo-profile.md",
+      "target_file": "concepts/baryon-acoustic-oscillation-large-scale-structure.md",
+      "relation": "wikilink",
+      "resolved": true,
+      "weight": 1,
+      "raw_targets": [
+        "baryon-acoustic-oscillation-large-scale-structure"
+      ],
+      "display_labels": [
+        "baryon-acoustic-oscillation-large-scale-structure"
+      ],
+      "mentions": [
+        {
+          "raw_target": "baryon-acoustic-oscillation-large-scale-structure",
+          "label": "baryon-acoustic-oscillation-large-scale-structure",
+          "section": "関連概念",
+          "line": 23,
+          "resolved_via": "slug"
+        }
+      ],
+      "ambiguous": false,
+      "candidates": [
+        "baryon-acoustic-oscillation-large-scale-structure"
+      ]
+    },
+    {
+      "id": "nfw-dark-matter-halo-profile->cmb-precision-cosmology",
+      "source": "nfw-dark-matter-halo-profile",
+      "target": "cmb-precision-cosmology",
+      "source_label": "暗黒物質ハローの普遍的密度プロファイル（NFWプロファイル）",
+      "target_label": "宇宙マイクロ波背景放射と精密宇宙論パラメータ決定",
+      "source_file": "concepts/nfw-dark-matter-halo-profile.md",
+      "target_file": "concepts/cmb-precision-cosmology.md",
+      "relation": "wikilink",
+      "resolved": true,
+      "weight": 1,
+      "raw_targets": [
+        "cmb-precision-cosmology"
+      ],
+      "display_labels": [
+        "cmb-precision-cosmology"
+      ],
+      "mentions": [
+        {
+          "raw_target": "cmb-precision-cosmology",
+          "label": "cmb-precision-cosmology",
+          "section": "関連概念",
+          "line": 23,
+          "resolved_via": "slug"
+        }
+      ],
+      "ambiguous": false,
+      "candidates": [
+        "cmb-precision-cosmology"
+      ]
+    },
+    {
+      "id": "nfw-dark-matter-halo-profile->cosmic-inflation",
+      "source": "nfw-dark-matter-halo-profile",
+      "target": "cosmic-inflation",
+      "source_label": "暗黒物質ハローの普遍的密度プロファイル（NFWプロファイル）",
+      "target_label": "宇宙インフレーション理論",
+      "source_file": "concepts/nfw-dark-matter-halo-profile.md",
+      "target_file": "concepts/cosmic-inflation.md",
+      "relation": "wikilink",
+      "resolved": true,
+      "weight": 1,
+      "raw_targets": [
+        "cosmic-inflation"
+      ],
+      "display_labels": [
+        "cosmic-inflation"
+      ],
+      "mentions": [
+        {
+          "raw_target": "cosmic-inflation",
+          "label": "cosmic-inflation",
+          "section": "関連概念",
+          "line": 23,
+          "resolved_via": "slug"
+        }
+      ],
+      "ambiguous": false,
+      "candidates": [
+        "cosmic-inflation"
       ]
     },
     {

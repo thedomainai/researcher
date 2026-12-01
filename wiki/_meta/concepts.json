@@ -27613,5 +27613,212 @@
     ],
     "domain": "law",
     "compiled_at": "2026-12-01"
+  },
+  {
+    "slug": "cmb-precision-cosmology",
+    "title_ja": "宇宙マイクロ波背景放射と精密宇宙論パラメータ決定",
+    "title_en": "Cosmic Microwave Background and Precision Cosmological Parameter Determination",
+    "description": "宇宙の残光放射であるCMBの発見と、その温度・分極異方性の精密観測により、ΛCDM宇宙模型の基本パラメータが高精度に決定された",
+    "mechanisms": [
+      "宇宙初期熱平衡放射の残光",
+      "音響振動によるパワースペクトル形成",
+      "再電離・分極の生成",
+      "スケール不変原始ゆらぎ"
+    ],
+    "related_sources": [
+      1,
+      2,
+      9,
+      13,
+      14,
+      15,
+      19,
+      20
+    ],
+    "source_files": [
+      "raw/papers/cosmology_astrophysics/five-yearwilkinson-microwave-anisotropy-probeobservations-cosmological-interpret.md",
+      "raw/papers/cosmology_astrophysics/a-measurement-of-excess-antenna-temperature-at-4080-mcs.md",
+      "raw/papers/cosmology_astrophysics/small-scale-fluctuations-of-relic-radiation.md",
+      "raw/papers/cosmology_astrophysics/planck-2018-results-vi-cosmological-parameters.md",
+      "raw/papers/cosmology_astrophysics/planck-2015-results-xiii-cosmological-parameters.md",
+      "raw/papers/cosmology_astrophysics/firstyear-wilkinson-microwave-anisotropy-probe-wmap-observations-determination-o.md",
+      "raw/papers/cosmology_astrophysics/seven-yearwilkinson-microwave-anisotropy-probewmap-observations-cosmological-int.md",
+      "raw/papers/cosmology_astrophysics/planck-2013-results-xvi-cosmological-parameters.md"
+    ],
+    "domain": "cosmology_astrophysics",
+    "compiled_at": "2026-12-02"
+  },
+  {
+    "slug": "baryon-acoustic-oscillation-large-scale-structure",
+    "title_ja": "バリオン音響振動と大規模構造による宇宙論的制約",
+    "title_en": "Baryon Acoustic Oscillations and Large-Scale Structure Cosmological Constraints",
+    "description": "初期宇宙の音響振動が刻んだ標準ものさしと銀河・物質分布の統計的性質を用い、複数の独立プローブを組み合わせて宇宙膨張史とパラメータ縮退を解く観測的枠組み",
+    "mechanisms": [
+      "音響振動による標準ものさしの形成",
+      "赤方偏移歪みによる構造成長の測定",
+      "複数プローブ間の縮退解消（相補性）",
+      "重力レンズによる物質分布トレース"
+    ],
+    "related_sources": [
+      3,
+      4,
+      5,
+      6,
+      10
+    ],
+    "source_files": [
+      "raw/papers/cosmology_astrophysics/the-clustering-of-galaxies-in-the-completed-sdss-iii-baryon-oscillation-spectros.md",
+      "raw/papers/cosmology_astrophysics/the-clustering-of-galaxies-in-the-sdss-iii-baryon-oscillation-spectroscopic-surv.md",
+      "raw/papers/cosmology_astrophysics/completed-sdss-iv-extended-baryon-oscillation-spectroscopic-survey-cosmological-.md",
+      "raw/papers/cosmology_astrophysics/dark-energy-survey-year-3-results-cosmological-constraints-from-galaxy-clusterin.md",
+      "raw/papers/cosmology_astrophysics/cosmic-complementarity-joint-parameter-estimation-from-cosmic-microwave-backgrou.md"
+    ],
+    "domain": "cosmology_astrophysics",
+    "compiled_at": "2026-12-02"
+  },
+  {
+    "slug": "cosmological-constant-dark-energy-acceleration",
+    "title_ja": "宇宙定数と暗黒エネルギーによる宇宙加速膨張",
+    "title_en": "Cosmological Constant and Dark Energy-Driven Cosmic Acceleration",
+    "description": "一般相対論への宇宙項導入という理論的起源から、Ia型超新星観測によるその実証（宇宙の加速膨張の発見）に至る理論と観測の系譜",
+    "mechanisms": [
+      "真空エネルギーによる反発的重力",
+      "標準光源による光度距離測定",
+      "時間依存する計量膨張"
+    ],
+    "related_sources": [
+      7,
+      11,
+      12
+    ],
+    "source_files": [
+      "raw/papers/cosmology_astrophysics/cosmological-considerations-in-the-general-theory-of-relativity.md",
+      "raw/papers/cosmology_astrophysics/observational-evidence-from-supernovae-for-an-accelerating-universe-and-a-cosmol.md",
+      "raw/papers/cosmology_astrophysics/measurements-of-ω-and-λ-from-42-highredshift-supernovae.md"
+    ],
+    "domain": "cosmology_astrophysics",
+    "compiled_at": "2026-12-02"
+  },
+  {
+    "slug": "cosmic-inflation",
+    "title_ja": "宇宙インフレーション理論",
+    "title_en": "Cosmic Inflationary Theory",
+    "description": "初期宇宙の急速な指数的膨張によって地平線問題と平坦性問題を解決する理論的機構",
+    "mechanisms": [
+      "相転移による過冷却",
+      "指数関数的膨張",
+      "潜熱解放によるエントロピー生成"
+    ],
+    "related_sources": [
+      16
+    ],
+    "source_files": [
+      "raw/papers/cosmology_astrophysics/inflationary-universe-a-possible-solution-to-the-horizon-and-flatness-problems.md"
+    ],
+    "domain": "cosmology_astrophysics",
+    "compiled_at": "2026-12-02"
+  },
+  {
+    "slug": "nfw-dark-matter-halo-profile",
+    "title_ja": "暗黒物質ハローの普遍的密度プロファイル（NFWプロファイル）",
+    "title_en": "Universal Dark Matter Halo Density Profile (NFW Profile)",
+    "description": "階層的構造形成のN体シミュレーションから導かれる、質量に依らず普遍的な形を持つ暗黒物質ハローの密度分布則",
+    "mechanisms": [
+      "階層的クラスタリング形成",
+      "重力崩壊と動力学的平衡",
+      "形成時代に依存するスケール不変構造"
+    ],
+    "related_sources": [
+      17,
+      18
+    ],
+    "source_files": [
+      "raw/papers/cosmology_astrophysics/a-universal-density-profile-from-hierarchical-clustering.md",
+      "raw/papers/cosmology_astrophysics/the-structure-of-cold-dark-matter-halos.md"
+    ],
+    "domain": "cosmology_astrophysics",
+    "compiled_at": "2026-12-02"
+  },
+  {
+    "slug": "cosmological-constant-problem",
+    "title_ja": "宇宙定数問題",
+    "title_en": "The Cosmological Constant Problem",
+    "description": "素粒子物理学的な真空エネルギーの理論予測値が観測される宇宙定数と120桁程度異なるという、場の量子論と重力理論の間の未解決の整合性問題",
+    "mechanisms": [
+      "真空エネルギーの量子論的発散",
+      "超対称性によるキャンセレーション欠如",
+      "人択原理的選択"
+    ],
+    "related_sources": [
+      1
+    ],
+    "source_files": [
+      "raw/papers/cosmology_astrophysics/the-cosmological-constant-problem.md"
+    ],
+    "domain": "cosmology_astrophysics",
+    "compiled_at": "2026-12-02"
+  },
+  {
+    "slug": "hubble-constant-tension",
+    "title_ja": "ハッブル定数の緊張問題",
+    "title_en": "Hubble Constant Tension",
+    "description": "セファイド-超新星による局所的距離梯子測定と、CMBやBAOなど初期宇宙由来の推定から導かれる宇宙膨張率H0の間に統計的に有意な不一致が存在する問題",
+    "mechanisms": [
+      "距離梯子による逐次校正",
+      "音速ホライズンを標準尺度とする早期宇宙推定",
+      "系統誤差と新物理仮説の競合"
+    ],
+    "related_sources": [
+      2,
+      3,
+      14,
+      18
+    ],
+    "source_files": [
+      "raw/papers/cosmology_astrophysics/a-comprehensive-measurement-of-the-local-value-of-the-hubble-constant-with-1-km-.md",
+      "raw/papers/cosmology_astrophysics/nine-year-wilkinson-microwave-anisotropy-probe-wmap-observations-final-maps-and-.md",
+      "raw/papers/cosmology_astrophysics/a-24-determination-of-the-local-value-of-the-hubble-constant.md",
+      "raw/papers/cosmology_astrophysics/desi-2024-vi-cosmological-constraints-from-the-measurements-of-baryon-acoustic-o.md"
+    ],
+    "domain": "cosmology_astrophysics",
+    "compiled_at": "2026-12-02"
+  },
+  {
+    "slug": "false-vacuum-decay",
+    "title_ja": "偽真空の崩壊",
+    "title_en": "False Vacuum Decay",
+    "description": "量子トンネル効果による気泡核形成を介して、偽真空状態が真の真空状態へ転移する半古典的機構とその崩壊率の系統的計算",
+    "mechanisms": [
+      "量子トンネル効果",
+      "気泡核形成（バウンス解）",
+      "半古典近似によるインスタントン計算"
+    ],
+    "related_sources": [
+      5
+    ],
+    "source_files": [
+      "raw/papers/cosmology_astrophysics/fate-of-the-false-vacuum-semiclassical-theory.md"
+    ],
+    "domain": "cosmology_astrophysics",
+    "compiled_at": "2026-12-02"
+  },
+  {
+    "slug": "missing-satellites-problem",
+    "title_ja": "衛星銀河欠損問題",
+    "title_en": "Missing Satellites Problem",
+    "description": "冷たい暗黒物質モデルが予測する銀河系サイズハロー内のサブハロー数が、観測される衛星銀河数を大幅に上回るという小スケール構造問題",
+    "mechanisms": [
+      "階層的構造形成におけるサブハロー生存",
+      "バリオン物理による光度抑制との対立",
+      "小スケールでのCDMパラダイム検証"
+    ],
+    "related_sources": [
+      4
+    ],
+    "source_files": [
+      "raw/papers/cosmology_astrophysics/where-are-the-missing-galactic-satellites.md"
+    ],
+    "domain": "cosmology_astrophysics",
+    "compiled_at": "2026-12-02"
   }
 ]
