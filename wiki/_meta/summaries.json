@@ -2777,6 +2777,12 @@
   "title_en": "Customer Engagement in Service-Dominant Logic",
   "why": ""
  },
+ "dark-energy-equation-of-state-observational-probes": {
+  "at": "2026-12-05T21:36:13+00:00",
+  "summary": "ダークエネルギーの正体を特定の理論モデルに頼らず絞り込むため、膨張史の幾何学測定・銀河団物理・宇宙年代学・広域サーベイという独立した観測手法を組み合わせ、その一致・不一致自体を検証力として用いる。",
+  "title_en": "Observational Probes of Dark Energy Equation of State",
+  "why": "単一手法の結果だけでは系統誤差やモデル依存性を排除できず、独立プローブ間の整合性確認を前提とした評価設計が必要になる。"
+ },
  "dark-personality-traits-in-management": {
   "at": "2026-10-01T09:46:09+00:00",
   "summary": "プロジェクトマネージャーのナルシシズムやマキャベリズムなどダークパーソナリティ特性は、レベルが高いほどプロジェクトパフォーマンスを低下させる傾向がある。",
@@ -4469,6 +4475,12 @@
   "title_en": "Hierarchical Decomposition and Sequential Decision under Bounded Information",
   "why": "AIと人間が混在し全情報を誰も持てない組織では、階層境界の設計と問い・観測の順序設計が意思決定の質を左右する。"
  },
+ "hierarchical-dark-matter-halo-structure-formation": {
+  "at": "2026-12-05T21:36:13+00:00",
+  "summary": "宇宙の大規模構造は微小な密度ゆらぎがダークマターの重力で合体を繰り返し成長する階層的過程で形成され、ハローの質量関数やサブハロー統計は理論と弱レンズ観測の両面から宇宙論パラメータの検証基盤となる。",
+  "title_en": "Hierarchical Dark Matter Halo Structure Formation",
+  "why": ""
+ },
  "hierarchical-decomposition-under-information-limits": {
   "at": "2026-10-01T09:51:54+00:00",
   "summary": "通信・計算・注意の有限性により大域最適は原理的に不可能であり、システムは階層分解と局所大域のトレードオフ、指標による資源優先順位付けに帰着する。",
@@ -5831,6 +5843,12 @@
   "title_en": "Multiple Embeddedness in MNEs",
   "why": "分散組織にAIを展開する際も、現地適応と全体統合のバランスと子会社の自発性を活かす設計が有効となる。"
  },
+ "modified-gravity-dark-energy-alternative": {
+  "at": "2026-12-05T21:36:13+00:00",
+  "summary": "宇宙の加速膨張を未知のエネルギー成分ではなく重力法則自体の大スケールでの修正によって説明しようとする理論群で、f(R)重力やブレーン模型が物質的起源と幾何学的起源という根本的な選択肢を提示する。",
+  "title_en": "Modified Gravity as an Alternative to Dark Energy",
+  "why": ""
+ },
  "moral-competence-as-structural-coherence": {
   "at": "2026-10-01T09:57:51+00:00",
   "summary": "価値の正解が定まらない状況では、判断の内容ではなく判定の一貫性や論証の構造的質を評価軸とし、利害対立は制度設計で調停すべきだとする原理。",
@@ -6845,6 +6863,12 @@
   "title_en": "Quality 4.0",
   "why": "AI・IoT等のデータ技術を品質管理に組み込む際は、DX推進と探索・深化の両立を設計することが持続的成果につながる。"
  },
+ "quantum-origin-of-cosmological-perturbations": {
+  "at": "2026-12-05T21:36:13+00:00",
+  "summary": "初期宇宙の量子的なゆらぎが急膨張によってホライズンを超えるまで引き伸ばされ振幅が凍結して古典的な密度ゆらぎに転化し、銀河など大規模構造の種となるという理論的機構を指す。",
+  "title_en": "Quantum Origin of Cosmological Perturbations",
+  "why": ""
+ },
  "queering-robotics-ethics": {
   "at": "2026-10-01T10:01:41+00:00",
   "summary": "ロボット設計におけるクィア倫理は、人型ロボットに内在する異性愛規範や性差別的前提を、クィア・ラカン精神分析とニュー・マテリアリズムの融合により根本から問い直す。",
@@ -7469,6 +7493,12 @@
   "title_en": "Small Group Dynamics",
   "why": ""
  },
+ "small-scale-challenges-to-lcdm-paradigm": {
+  "at": "2026-12-05T21:36:13+00:00",
+  "summary": "ダークエネルギーと冷たいダークマターを組むΛCDMモデルは大規模構造では観測と高く整合する一方、1Mpc以下の小スケールではカスプ/コア問題やミッシング・サテライト問題など理論予測と観測の系統的なずれが残る。",
+  "title_en": "Small-Scale Challenges to the LCDM Paradigm",
+  "why": "バリオン物理とダークマター物理のどちらに起因するか未解明であり、観測技術の限界が示す不一致を安易にモデルの破綻と断定できない。"
+ },
  "smart-curricula": {
   "at": "2026-10-01T10:05:04+00:00",
   "summary": "AIとデジタル技術の統合により、固定的だった教育課程を学習者や社会の変化にリアルタイムで適応する動的な枠組みへ再構成する動きを指す。",
@@ -7785,6 +7815,12 @@
   "at": "2026-10-01T10:07:56+00:00",
   "summary": "ストレスを個人と環境の相互作用として捉え、認知的評価と対処に加え社会的支援が健康やウェルビーイングの維持に重要な役割を果たすとする理論である。",
   "title_en": "Stress Appraisal Coping Theory and Social Support",
+  "why": ""
+ },
+ "string-landscape-and-swampland-conjecture": {
+  "at": "2026-12-05T21:36:13+00:00",
+  "summary": "超弦理論が許す真空の集合であるランドスケープと、見かけ上矛盾がないが量子重力とは整合しない有効場理論の集合であるスワンプランドの境界探求が、宇宙定数が極端に小さい理由を説明する手がかりとされる。",
+  "title_en": "String Landscape and the Swampland Conjecture",
   "why": ""
  },
  "structural-ai-framework": {
@@ -8530,6 +8566,12 @@
   "summary": "近藤勝が提案した意志運動理論は、古典力学の方程式を模して行動から意志の動態を数学的に推定し、行動モデリングや意思決定支援への応用を目指す。",
   "title_en": "Volitional Motion Theory",
   "why": "行動から意志を測定可能な動態として扱う枠組みは、意思決定支援システムの設計に新たな指標を提供しうる。"
+ },
+ "wimp-dark-matter-detection-experiments": {
+  "at": "2026-12-05T21:36:13+00:00",
+  "summary": "暗黒物質の有力候補WIMPを地下検出器での直接探索と天体ガンマ線観測による間接探索の二経路で探し続け、発見ではなく相互作用強度の上限を次々と更新する排除の積み重ねが検証の進展を示す。",
+  "title_en": "Experimental Search for WIMP Dark Matter",
+  "why": ""
  },
  "worker-driven-tacit-knowledge-capture": {
   "at": "2026-10-01T10:09:09+00:00",

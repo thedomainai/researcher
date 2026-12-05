@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-02T06:37:29.081916",
+  "generated_at": "2026-12-06T06:35:49.827664",
   "summary": {
-    "articles_scanned": 1423,
-    "nodes": 3693,
-    "resolved_nodes": 1423,
+    "articles_scanned": 1430,
+    "nodes": 3700,
+    "resolved_nodes": 1430,
     "unresolved_nodes": 2270,
-    "edges": 6981,
-    "resolved_edges": 4021,
+    "edges": 7000,
+    "resolved_edges": 4040,
     "unresolved_edges": 2960,
-    "link_mentions": 7330,
-    "valid_source_refs": 2631,
+    "link_mentions": 7349,
+    "valid_source_refs": 2670,
     "invalid_source_refs": 130,
-    "isolated_concepts": 106
+    "isolated_concepts": 107
   },
   "nodes": {
     "absorption-capacity-bottleneck-saturation": {
@@ -45831,6 +45831,22 @@
       "file": "concepts/baryon-acoustic-oscillation-large-scale-structure.md",
       "inbound": [
         {
+          "id": "dark-energy-equation-of-state-observational-probes",
+          "label": "ダークエネルギー状態方程式の観測的制約手法",
+          "resolved": true,
+          "weight": 1,
+          "source_file": "concepts/dark-energy-equation-of-state-observational-probes.md",
+          "mentions": [
+            {
+              "raw_target": "baryon-acoustic-oscillation-large-scale-structure",
+              "label": "baryon-acoustic-oscillation-large-scale-structure",
+              "section": "関連概念",
+              "line": 25,
+              "resolved_via": "slug"
+            }
+          ]
+        },
+        {
           "id": "hubble-constant-tension",
           "label": "ハッブル定数の緊張問題",
           "resolved": true,
@@ -45874,6 +45890,22 @@
               "label": "baryon-acoustic-oscillation-large-scale-structure",
               "section": "関連概念",
               "line": 23,
+              "resolved_via": "slug"
+            }
+          ]
+        },
+        {
+          "id": "hierarchical-dark-matter-halo-structure-formation",
+          "label": "階層的構造形成とダークマターハローの統計",
+          "resolved": true,
+          "weight": 1,
+          "source_file": "concepts/hierarchical-dark-matter-halo-structure-formation.md",
+          "mentions": [
+            {
+              "raw_target": "baryon-acoustic-oscillation-large-scale-structure",
+              "label": "baryon-acoustic-oscillation-large-scale-structure",
+              "section": "関連概念",
+              "line": 31,
               "resolved_via": "slug"
             }
           ]
@@ -60044,6 +60076,22 @@
       "file": "concepts/cmb-precision-cosmology.md",
       "inbound": [
         {
+          "id": "dark-energy-equation-of-state-observational-probes",
+          "label": "ダークエネルギー状態方程式の観測的制約手法",
+          "resolved": true,
+          "weight": 1,
+          "source_file": "concepts/dark-energy-equation-of-state-observational-probes.md",
+          "mentions": [
+            {
+              "raw_target": "cmb-precision-cosmology",
+              "label": "cmb-precision-cosmology",
+              "section": "関連概念",
+              "line": 25,
+              "resolved_via": "slug"
+            }
+          ]
+        },
+        {
           "id": "hubble-constant-tension",
           "label": "ハッブル定数の緊張問題",
           "resolved": true,
@@ -60103,6 +60151,22 @@
               "label": "cmb-precision-cosmology",
               "section": "関連概念",
               "line": 23,
+              "resolved_via": "slug"
+            }
+          ]
+        },
+        {
+          "id": "hierarchical-dark-matter-halo-structure-formation",
+          "label": "階層的構造形成とダークマターハローの統計",
+          "resolved": true,
+          "weight": 1,
+          "source_file": "concepts/hierarchical-dark-matter-halo-structure-formation.md",
+          "mentions": [
+            {
+              "raw_target": "cmb-precision-cosmology",
+              "label": "cmb-precision-cosmology",
+              "section": "関連概念",
+              "line": 31,
               "resolved_via": "slug"
             }
           ]
@@ -79999,6 +80063,22 @@
               "resolved_via": "slug"
             }
           ]
+        },
+        {
+          "id": "string-landscape-and-swampland-conjecture",
+          "label": "超弦理論のランドスケープとスワンプランド予想",
+          "resolved": true,
+          "weight": 1,
+          "source_file": "concepts/string-landscape-and-swampland-conjecture.md",
+          "mentions": [
+            {
+              "raw_target": "cosmic-inflation",
+              "label": "cosmic-inflation",
+              "section": "関連概念",
+              "line": 25,
+              "resolved_via": "slug"
+            }
+          ]
         }
       ],
       "outbound": [
@@ -80091,11 +80171,43 @@
       "file": "concepts/cosmological-constant-dark-energy-acceleration.md",
       "inbound": [
         {
+          "id": "dark-energy-equation-of-state-observational-probes",
+          "label": "ダークエネルギー状態方程式の観測的制約手法",
+          "resolved": true,
+          "weight": 1,
+          "source_file": "concepts/dark-energy-equation-of-state-observational-probes.md",
+          "mentions": [
+            {
+              "raw_target": "cosmological-constant-dark-energy-acceleration",
+              "label": "cosmological-constant-dark-energy-acceleration",
+              "section": "関連概念",
+              "line": 25,
+              "resolved_via": "slug"
+            }
+          ]
+        },
+        {
           "id": "hubble-constant-tension",
           "label": "ハッブル定数の緊張問題",
           "resolved": true,
           "weight": 1,
           "source_file": "concepts/hubble-constant-tension.md",
+          "mentions": [
+            {
+              "raw_target": "cosmological-constant-dark-energy-acceleration",
+              "label": "cosmological-constant-dark-energy-acceleration",
+              "section": "関連概念",
+              "line": 27,
+              "resolved_via": "slug"
+            }
+          ]
+        },
+        {
+          "id": "modified-gravity-dark-energy-alternative",
+          "label": "修正重力によるダークエネルギーの代替説明",
+          "resolved": true,
+          "weight": 1,
+          "source_file": "concepts/modified-gravity-dark-energy-alternative.md",
           "mentions": [
             {
               "raw_target": "cosmological-constant-dark-energy-acceleration",
@@ -80144,6 +80256,22 @@
               "resolved_via": "slug"
             }
           ]
+        },
+        {
+          "id": "string-landscape-and-swampland-conjecture",
+          "label": "超弦理論のランドスケープとスワンプランド予想",
+          "resolved": true,
+          "weight": 1,
+          "source_file": "concepts/string-landscape-and-swampland-conjecture.md",
+          "mentions": [
+            {
+              "raw_target": "cosmological-constant-dark-energy-acceleration",
+              "label": "cosmological-constant-dark-energy-acceleration",
+              "section": "関連概念",
+              "line": 25,
+              "resolved_via": "slug"
+            }
+          ]
         }
       ],
       "outbound": []
@@ -80155,7 +80283,56 @@
       "resolved": true,
       "kind": "concept",
       "file": "concepts/cosmological-constant-problem.md",
-      "inbound": [],
+      "inbound": [
+        {
+          "id": "dark-energy-equation-of-state-observational-probes",
+          "label": "ダークエネルギー状態方程式の観測的制約手法",
+          "resolved": true,
+          "weight": 1,
+          "source_file": "concepts/dark-energy-equation-of-state-observational-probes.md",
+          "mentions": [
+            {
+              "raw_target": "cosmological-constant-problem",
+              "label": "cosmological-constant-problem",
+              "section": "関連概念",
+              "line": 25,
+              "resolved_via": "slug"
+            }
+          ]
+        },
+        {
+          "id": "modified-gravity-dark-energy-alternative",
+          "label": "修正重力によるダークエネルギーの代替説明",
+          "resolved": true,
+          "weight": 1,
+          "source_file": "concepts/modified-gravity-dark-energy-alternative.md",
+          "mentions": [
+            {
+              "raw_target": "cosmological-constant-problem",
+              "label": "cosmological-constant-problem",
+              "section": "関連概念",
+              "line": 27,
+              "resolved_via": "slug"
+            }
+          ]
+        },
+        {
+          "id": "string-landscape-and-swampland-conjecture",
+          "label": "超弦理論のランドスケープとスワンプランド予想",
+          "resolved": true,
+          "weight": 1,
+          "source_file": "concepts/string-landscape-and-swampland-conjecture.md",
+          "mentions": [
+            {
+              "raw_target": "cosmological-constant-problem",
+              "label": "cosmological-constant-problem",
+              "section": "関連概念",
+              "line": 25,
+              "resolved_via": "slug"
+            }
+          ]
+        }
+      ],
       "outbound": [
         {
           "id": "cosmological-constant-dark-energy-acceleration",
@@ -157467,6 +157644,173 @@
       ],
       "outbound": []
     },
+    "dark-energy-equation-of-state-observational-probes": {
+      "id": "dark-energy-equation-of-state-observational-probes",
+      "slug": "dark-energy-equation-of-state-observational-probes",
+      "label": "ダークエネルギー状態方程式の観測的制約手法",
+      "resolved": true,
+      "kind": "concept",
+      "file": "concepts/dark-energy-equation-of-state-observational-probes.md",
+      "inbound": [],
+      "outbound": [
+        {
+          "id": "hubble-constant-tension",
+          "label": "ハッブル定数の緊張問題",
+          "resolved": true,
+          "weight": 1,
+          "target_file": "concepts/hubble-constant-tension.md",
+          "raw_targets": [
+            "hubble-constant-tension"
+          ],
+          "display_labels": [
+            "hubble-constant-tension"
+          ],
+          "mentions": [
+            {
+              "raw_target": "hubble-constant-tension",
+              "label": "hubble-constant-tension",
+              "section": "関連概念",
+              "line": 25,
+              "resolved_via": "slug"
+            }
+          ],
+          "ambiguous": false,
+          "candidates": [
+            "hubble-constant-tension"
+          ]
+        },
+        {
+          "id": "baryon-acoustic-oscillation-large-scale-structure",
+          "label": "バリオン音響振動と大規模構造による宇宙論的制約",
+          "resolved": true,
+          "weight": 1,
+          "target_file": "concepts/baryon-acoustic-oscillation-large-scale-structure.md",
+          "raw_targets": [
+            "baryon-acoustic-oscillation-large-scale-structure"
+          ],
+          "display_labels": [
+            "baryon-acoustic-oscillation-large-scale-structure"
+          ],
+          "mentions": [
+            {
+              "raw_target": "baryon-acoustic-oscillation-large-scale-structure",
+              "label": "baryon-acoustic-oscillation-large-scale-structure",
+              "section": "関連概念",
+              "line": 25,
+              "resolved_via": "slug"
+            }
+          ],
+          "ambiguous": false,
+          "candidates": [
+            "baryon-acoustic-oscillation-large-scale-structure"
+          ]
+        },
+        {
+          "id": "modified-gravity-dark-energy-alternative",
+          "label": "修正重力によるダークエネルギーの代替説明",
+          "resolved": true,
+          "weight": 1,
+          "target_file": "concepts/modified-gravity-dark-energy-alternative.md",
+          "raw_targets": [
+            "modified-gravity-dark-energy-alternative"
+          ],
+          "display_labels": [
+            "modified-gravity-dark-energy-alternative"
+          ],
+          "mentions": [
+            {
+              "raw_target": "modified-gravity-dark-energy-alternative",
+              "label": "modified-gravity-dark-energy-alternative",
+              "section": "関連概念",
+              "line": 25,
+              "resolved_via": "slug"
+            }
+          ],
+          "ambiguous": false,
+          "candidates": [
+            "modified-gravity-dark-energy-alternative"
+          ]
+        },
+        {
+          "id": "cmb-precision-cosmology",
+          "label": "宇宙マイクロ波背景放射と精密宇宙論パラメータ決定",
+          "resolved": true,
+          "weight": 1,
+          "target_file": "concepts/cmb-precision-cosmology.md",
+          "raw_targets": [
+            "cmb-precision-cosmology"
+          ],
+          "display_labels": [
+            "cmb-precision-cosmology"
+          ],
+          "mentions": [
+            {
+              "raw_target": "cmb-precision-cosmology",
+              "label": "cmb-precision-cosmology",
+              "section": "関連概念",
+              "line": 25,
+              "resolved_via": "slug"
+            }
+          ],
+          "ambiguous": false,
+          "candidates": [
+            "cmb-precision-cosmology"
+          ]
+        },
+        {
+          "id": "cosmological-constant-dark-energy-acceleration",
+          "label": "宇宙定数と暗黒エネルギーによる宇宙加速膨張",
+          "resolved": true,
+          "weight": 1,
+          "target_file": "concepts/cosmological-constant-dark-energy-acceleration.md",
+          "raw_targets": [
+            "cosmological-constant-dark-energy-acceleration"
+          ],
+          "display_labels": [
+            "cosmological-constant-dark-energy-acceleration"
+          ],
+          "mentions": [
+            {
+              "raw_target": "cosmological-constant-dark-energy-acceleration",
+              "label": "cosmological-constant-dark-energy-acceleration",
+              "section": "関連概念",
+              "line": 25,
+              "resolved_via": "slug"
+            }
+          ],
+          "ambiguous": false,
+          "candidates": [
+            "cosmological-constant-dark-energy-acceleration"
+          ]
+        },
+        {
+          "id": "cosmological-constant-problem",
+          "label": "宇宙定数問題",
+          "resolved": true,
+          "weight": 1,
+          "target_file": "concepts/cosmological-constant-problem.md",
+          "raw_targets": [
+            "cosmological-constant-problem"
+          ],
+          "display_labels": [
+            "cosmological-constant-problem"
+          ],
+          "mentions": [
+            {
+              "raw_target": "cosmological-constant-problem",
+              "label": "cosmological-constant-problem",
+              "section": "関連概念",
+              "line": 25,
+              "resolved_via": "slug"
+            }
+          ],
+          "ambiguous": false,
+          "candidates": [
+            "cosmological-constant-problem"
+          ]
+        }
+      ]
+    },
     "dark-personality-traits-in-management": {
       "id": "dark-personality-traits-in-management",
       "slug": "dark-personality-traits-in-management",
@@ -193738,7 +194082,24 @@
       "resolved": true,
       "kind": "concept",
       "file": "concepts/false-vacuum-decay.md",
-      "inbound": [],
+      "inbound": [
+        {
+          "id": "string-landscape-and-swampland-conjecture",
+          "label": "超弦理論のランドスケープとスワンプランド予想",
+          "resolved": true,
+          "weight": 1,
+          "source_file": "concepts/string-landscape-and-swampland-conjecture.md",
+          "mentions": [
+            {
+              "raw_target": "false-vacuum-decay",
+              "label": "false-vacuum-decay",
+              "section": "関連概念",
+              "line": 25,
+              "resolved_via": "slug"
+            }
+          ]
+        }
+      ],
       "outbound": []
     },
     "federated-governance-model": {
@@ -210097,6 +210458,138 @@
         }
       ]
     },
+    "hierarchical-dark-matter-halo-structure-formation": {
+      "id": "hierarchical-dark-matter-halo-structure-formation",
+      "slug": "hierarchical-dark-matter-halo-structure-formation",
+      "label": "階層的構造形成とダークマターハローの統計",
+      "resolved": true,
+      "kind": "concept",
+      "file": "concepts/hierarchical-dark-matter-halo-structure-formation.md",
+      "inbound": [
+        {
+          "id": "small-scale-challenges-to-lcdm-paradigm",
+          "label": "ΛCDMモデルの小スケール問題",
+          "resolved": true,
+          "weight": 1,
+          "source_file": "concepts/small-scale-challenges-to-lcdm-paradigm.md",
+          "mentions": [
+            {
+              "raw_target": "hierarchical-dark-matter-halo-structure-formation",
+              "label": "hierarchical-dark-matter-halo-structure-formation",
+              "section": "関連概念",
+              "line": 26,
+              "resolved_via": "slug"
+            }
+          ]
+        }
+      ],
+      "outbound": [
+        {
+          "id": "baryon-acoustic-oscillation-large-scale-structure",
+          "label": "バリオン音響振動と大規模構造による宇宙論的制約",
+          "resolved": true,
+          "weight": 1,
+          "target_file": "concepts/baryon-acoustic-oscillation-large-scale-structure.md",
+          "raw_targets": [
+            "baryon-acoustic-oscillation-large-scale-structure"
+          ],
+          "display_labels": [
+            "baryon-acoustic-oscillation-large-scale-structure"
+          ],
+          "mentions": [
+            {
+              "raw_target": "baryon-acoustic-oscillation-large-scale-structure",
+              "label": "baryon-acoustic-oscillation-large-scale-structure",
+              "section": "関連概念",
+              "line": 31,
+              "resolved_via": "slug"
+            }
+          ],
+          "ambiguous": false,
+          "candidates": [
+            "baryon-acoustic-oscillation-large-scale-structure"
+          ]
+        },
+        {
+          "id": "cmb-precision-cosmology",
+          "label": "宇宙マイクロ波背景放射と精密宇宙論パラメータ決定",
+          "resolved": true,
+          "weight": 1,
+          "target_file": "concepts/cmb-precision-cosmology.md",
+          "raw_targets": [
+            "cmb-precision-cosmology"
+          ],
+          "display_labels": [
+            "cmb-precision-cosmology"
+          ],
+          "mentions": [
+            {
+              "raw_target": "cmb-precision-cosmology",
+              "label": "cmb-precision-cosmology",
+              "section": "関連概念",
+              "line": 31,
+              "resolved_via": "slug"
+            }
+          ],
+          "ambiguous": false,
+          "candidates": [
+            "cmb-precision-cosmology"
+          ]
+        },
+        {
+          "id": "nfw-dark-matter-halo-profile",
+          "label": "暗黒物質ハローの普遍的密度プロファイル（NFWプロファイル）",
+          "resolved": true,
+          "weight": 1,
+          "target_file": "concepts/nfw-dark-matter-halo-profile.md",
+          "raw_targets": [
+            "nfw-dark-matter-halo-profile"
+          ],
+          "display_labels": [
+            "nfw-dark-matter-halo-profile"
+          ],
+          "mentions": [
+            {
+              "raw_target": "nfw-dark-matter-halo-profile",
+              "label": "nfw-dark-matter-halo-profile",
+              "section": "関連概念",
+              "line": 31,
+              "resolved_via": "slug"
+            }
+          ],
+          "ambiguous": false,
+          "candidates": [
+            "nfw-dark-matter-halo-profile"
+          ]
+        },
+        {
+          "id": "missing-satellites-problem",
+          "label": "衛星銀河欠損問題",
+          "resolved": true,
+          "weight": 1,
+          "target_file": "concepts/missing-satellites-problem.md",
+          "raw_targets": [
+            "missing-satellites-problem"
+          ],
+          "display_labels": [
+            "missing-satellites-problem"
+          ],
+          "mentions": [
+            {
+              "raw_target": "missing-satellites-problem",
+              "label": "missing-satellites-problem",
+              "section": "関連概念",
+              "line": 31,
+              "resolved_via": "slug"
+            }
+          ],
+          "ambiguous": false,
+          "candidates": [
+            "missing-satellites-problem"
+          ]
+        }
+      ]
+    },
     "hierarchical-decomposition-under-information-limits": {
       "id": "hierarchical-decomposition-under-information-limits",
       "slug": "hierarchical-decomposition-under-information-limits",
@@ -211826,7 +212319,24 @@
       "resolved": true,
       "kind": "concept",
       "file": "concepts/hubble-constant-tension.md",
-      "inbound": [],
+      "inbound": [
+        {
+          "id": "dark-energy-equation-of-state-observational-probes",
+          "label": "ダークエネルギー状態方程式の観測的制約手法",
+          "resolved": true,
+          "weight": 1,
+          "source_file": "concepts/dark-energy-equation-of-state-observational-probes.md",
+          "mentions": [
+            {
+              "raw_target": "hubble-constant-tension",
+              "label": "hubble-constant-tension",
+              "section": "関連概念",
+              "line": 25,
+              "resolved_via": "slug"
+            }
+          ]
+        }
+      ],
       "outbound": [
         {
           "id": "baryon-acoustic-oscillation-large-scale-structure",
@@ -248841,7 +249351,40 @@
       "resolved": true,
       "kind": "concept",
       "file": "concepts/missing-satellites-problem.md",
-      "inbound": [],
+      "inbound": [
+        {
+          "id": "small-scale-challenges-to-lcdm-paradigm",
+          "label": "ΛCDMモデルの小スケール問題",
+          "resolved": true,
+          "weight": 1,
+          "source_file": "concepts/small-scale-challenges-to-lcdm-paradigm.md",
+          "mentions": [
+            {
+              "raw_target": "missing-satellites-problem",
+              "label": "missing-satellites-problem",
+              "section": "関連概念",
+              "line": 26,
+              "resolved_via": "slug"
+            }
+          ]
+        },
+        {
+          "id": "hierarchical-dark-matter-halo-structure-formation",
+          "label": "階層的構造形成とダークマターハローの統計",
+          "resolved": true,
+          "weight": 1,
+          "source_file": "concepts/hierarchical-dark-matter-halo-structure-formation.md",
+          "mentions": [
+            {
+              "raw_target": "missing-satellites-problem",
+              "label": "missing-satellites-problem",
+              "section": "関連概念",
+              "line": 31,
+              "resolved_via": "slug"
+            }
+          ]
+        }
+      ],
       "outbound": [
         {
           "id": "nfw-dark-matter-halo-profile",
@@ -249691,6 +250234,86 @@
           "ambiguous": false,
           "candidates": [
             "ethical-anticipation-in-recommender-systems"
+          ]
+        }
+      ]
+    },
+    "modified-gravity-dark-energy-alternative": {
+      "id": "modified-gravity-dark-energy-alternative",
+      "slug": "modified-gravity-dark-energy-alternative",
+      "label": "修正重力によるダークエネルギーの代替説明",
+      "resolved": true,
+      "kind": "concept",
+      "file": "concepts/modified-gravity-dark-energy-alternative.md",
+      "inbound": [
+        {
+          "id": "dark-energy-equation-of-state-observational-probes",
+          "label": "ダークエネルギー状態方程式の観測的制約手法",
+          "resolved": true,
+          "weight": 1,
+          "source_file": "concepts/dark-energy-equation-of-state-observational-probes.md",
+          "mentions": [
+            {
+              "raw_target": "modified-gravity-dark-energy-alternative",
+              "label": "modified-gravity-dark-energy-alternative",
+              "section": "関連概念",
+              "line": 25,
+              "resolved_via": "slug"
+            }
+          ]
+        }
+      ],
+      "outbound": [
+        {
+          "id": "cosmological-constant-dark-energy-acceleration",
+          "label": "宇宙定数と暗黒エネルギーによる宇宙加速膨張",
+          "resolved": true,
+          "weight": 1,
+          "target_file": "concepts/cosmological-constant-dark-energy-acceleration.md",
+          "raw_targets": [
+            "cosmological-constant-dark-energy-acceleration"
+          ],
+          "display_labels": [
+            "cosmological-constant-dark-energy-acceleration"
+          ],
+          "mentions": [
+            {
+              "raw_target": "cosmological-constant-dark-energy-acceleration",
+              "label": "cosmological-constant-dark-energy-acceleration",
+              "section": "関連概念",
+              "line": 27,
+              "resolved_via": "slug"
+            }
+          ],
+          "ambiguous": false,
+          "candidates": [
+            "cosmological-constant-dark-energy-acceleration"
+          ]
+        },
+        {
+          "id": "cosmological-constant-problem",
+          "label": "宇宙定数問題",
+          "resolved": true,
+          "weight": 1,
+          "target_file": "concepts/cosmological-constant-problem.md",
+          "raw_targets": [
+            "cosmological-constant-problem"
+          ],
+          "display_labels": [
+            "cosmological-constant-problem"
+          ],
+          "mentions": [
+            {
+              "raw_target": "cosmological-constant-problem",
+              "label": "cosmological-constant-problem",
+              "section": "関連概念",
+              "line": 27,
+              "resolved_via": "slug"
+            }
+          ],
+          "ambiguous": false,
+          "candidates": [
+            "cosmological-constant-problem"
           ]
         }
       ]
@@ -259218,6 +259841,22 @@
       "file": "concepts/nfw-dark-matter-halo-profile.md",
       "inbound": [
         {
+          "id": "small-scale-challenges-to-lcdm-paradigm",
+          "label": "ΛCDMモデルの小スケール問題",
+          "resolved": true,
+          "weight": 1,
+          "source_file": "concepts/small-scale-challenges-to-lcdm-paradigm.md",
+          "mentions": [
+            {
+              "raw_target": "nfw-dark-matter-halo-profile",
+              "label": "nfw-dark-matter-halo-profile",
+              "section": "関連概念",
+              "line": 26,
+              "resolved_via": "slug"
+            }
+          ]
+        },
+        {
           "id": "missing-satellites-problem",
           "label": "衛星銀河欠損問題",
           "resolved": true,
@@ -259229,6 +259868,22 @@
               "label": "nfw-dark-matter-halo-profile",
               "section": "関連概念",
               "line": 25,
+              "resolved_via": "slug"
+            }
+          ]
+        },
+        {
+          "id": "hierarchical-dark-matter-halo-structure-formation",
+          "label": "階層的構造形成とダークマターハローの統計",
+          "resolved": true,
+          "weight": 1,
+          "source_file": "concepts/hierarchical-dark-matter-halo-structure-formation.md",
+          "mentions": [
+            {
+              "raw_target": "nfw-dark-matter-halo-profile",
+              "label": "nfw-dark-matter-halo-profile",
+              "section": "関連概念",
+              "line": 31,
               "resolved_via": "slug"
             }
           ]
@@ -279344,6 +279999,16 @@
         }
       ]
     },
+    "quantum-origin-of-cosmological-perturbations": {
+      "id": "quantum-origin-of-cosmological-perturbations",
+      "slug": "quantum-origin-of-cosmological-perturbations",
+      "label": "宇宙論的ゆらぎの量子的起源",
+      "resolved": true,
+      "kind": "concept",
+      "file": "concepts/quantum-origin-of-cosmological-perturbations.md",
+      "inbound": [],
+      "outbound": []
+    },
     "queering-robotics-ethics": {
       "id": "queering-robotics-ethics",
       "slug": "queering-robotics-ethics",
@@ -298667,6 +299332,95 @@
         }
       ]
     },
+    "small-scale-challenges-to-lcdm-paradigm": {
+      "id": "small-scale-challenges-to-lcdm-paradigm",
+      "slug": "small-scale-challenges-to-lcdm-paradigm",
+      "label": "ΛCDMモデルの小スケール問題",
+      "resolved": true,
+      "kind": "concept",
+      "file": "concepts/small-scale-challenges-to-lcdm-paradigm.md",
+      "inbound": [],
+      "outbound": [
+        {
+          "id": "nfw-dark-matter-halo-profile",
+          "label": "暗黒物質ハローの普遍的密度プロファイル（NFWプロファイル）",
+          "resolved": true,
+          "weight": 1,
+          "target_file": "concepts/nfw-dark-matter-halo-profile.md",
+          "raw_targets": [
+            "nfw-dark-matter-halo-profile"
+          ],
+          "display_labels": [
+            "nfw-dark-matter-halo-profile"
+          ],
+          "mentions": [
+            {
+              "raw_target": "nfw-dark-matter-halo-profile",
+              "label": "nfw-dark-matter-halo-profile",
+              "section": "関連概念",
+              "line": 26,
+              "resolved_via": "slug"
+            }
+          ],
+          "ambiguous": false,
+          "candidates": [
+            "nfw-dark-matter-halo-profile"
+          ]
+        },
+        {
+          "id": "missing-satellites-problem",
+          "label": "衛星銀河欠損問題",
+          "resolved": true,
+          "weight": 1,
+          "target_file": "concepts/missing-satellites-problem.md",
+          "raw_targets": [
+            "missing-satellites-problem"
+          ],
+          "display_labels": [
+            "missing-satellites-problem"
+          ],
+          "mentions": [
+            {
+              "raw_target": "missing-satellites-problem",
+              "label": "missing-satellites-problem",
+              "section": "関連概念",
+              "line": 26,
+              "resolved_via": "slug"
+            }
+          ],
+          "ambiguous": false,
+          "candidates": [
+            "missing-satellites-problem"
+          ]
+        },
+        {
+          "id": "hierarchical-dark-matter-halo-structure-formation",
+          "label": "階層的構造形成とダークマターハローの統計",
+          "resolved": true,
+          "weight": 1,
+          "target_file": "concepts/hierarchical-dark-matter-halo-structure-formation.md",
+          "raw_targets": [
+            "hierarchical-dark-matter-halo-structure-formation"
+          ],
+          "display_labels": [
+            "hierarchical-dark-matter-halo-structure-formation"
+          ],
+          "mentions": [
+            {
+              "raw_target": "hierarchical-dark-matter-halo-structure-formation",
+              "label": "hierarchical-dark-matter-halo-structure-formation",
+              "section": "関連概念",
+              "line": 26,
+              "resolved_via": "slug"
+            }
+          ],
+          "ambiguous": false,
+          "candidates": [
+            "hierarchical-dark-matter-halo-structure-formation"
+          ]
+        }
+      ]
+    },
     "smart-curricula": {
       "id": "smart-curricula",
       "slug": "smart-curricula",
@@ -307747,6 +308501,121 @@
           ],
           "ambiguous": false,
           "candidates": []
+        }
+      ]
+    },
+    "string-landscape-and-swampland-conjecture": {
+      "id": "string-landscape-and-swampland-conjecture",
+      "slug": "string-landscape-and-swampland-conjecture",
+      "label": "超弦理論のランドスケープとスワンプランド予想",
+      "resolved": true,
+      "kind": "concept",
+      "file": "concepts/string-landscape-and-swampland-conjecture.md",
+      "inbound": [],
+      "outbound": [
+        {
+          "id": "false-vacuum-decay",
+          "label": "偽真空の崩壊",
+          "resolved": true,
+          "weight": 1,
+          "target_file": "concepts/false-vacuum-decay.md",
+          "raw_targets": [
+            "false-vacuum-decay"
+          ],
+          "display_labels": [
+            "false-vacuum-decay"
+          ],
+          "mentions": [
+            {
+              "raw_target": "false-vacuum-decay",
+              "label": "false-vacuum-decay",
+              "section": "関連概念",
+              "line": 25,
+              "resolved_via": "slug"
+            }
+          ],
+          "ambiguous": false,
+          "candidates": [
+            "false-vacuum-decay"
+          ]
+        },
+        {
+          "id": "cosmic-inflation",
+          "label": "宇宙インフレーション理論",
+          "resolved": true,
+          "weight": 1,
+          "target_file": "concepts/cosmic-inflation.md",
+          "raw_targets": [
+            "cosmic-inflation"
+          ],
+          "display_labels": [
+            "cosmic-inflation"
+          ],
+          "mentions": [
+            {
+              "raw_target": "cosmic-inflation",
+              "label": "cosmic-inflation",
+              "section": "関連概念",
+              "line": 25,
+              "resolved_via": "slug"
+            }
+          ],
+          "ambiguous": false,
+          "candidates": [
+            "cosmic-inflation"
+          ]
+        },
+        {
+          "id": "cosmological-constant-dark-energy-acceleration",
+          "label": "宇宙定数と暗黒エネルギーによる宇宙加速膨張",
+          "resolved": true,
+          "weight": 1,
+          "target_file": "concepts/cosmological-constant-dark-energy-acceleration.md",
+          "raw_targets": [
+            "cosmological-constant-dark-energy-acceleration"
+          ],
+          "display_labels": [
+            "cosmological-constant-dark-energy-acceleration"
+          ],
+          "mentions": [
+            {
+              "raw_target": "cosmological-constant-dark-energy-acceleration",
+              "label": "cosmological-constant-dark-energy-acceleration",
+              "section": "関連概念",
+              "line": 25,
+              "resolved_via": "slug"
+            }
+          ],
+          "ambiguous": false,
+          "candidates": [
+            "cosmological-constant-dark-energy-acceleration"
+          ]
+        },
+        {
+          "id": "cosmological-constant-problem",
+          "label": "宇宙定数問題",
+          "resolved": true,
+          "weight": 1,
+          "target_file": "concepts/cosmological-constant-problem.md",
+          "raw_targets": [
+            "cosmological-constant-problem"
+          ],
+          "display_labels": [
+            "cosmological-constant-problem"
+          ],
+          "mentions": [
+            {
+              "raw_target": "cosmological-constant-problem",
+              "label": "cosmological-constant-problem",
+              "section": "関連概念",
+              "line": 25,
+              "resolved_via": "slug"
+            }
+          ],
+          "ambiguous": false,
+          "candidates": [
+            "cosmological-constant-problem"
+          ]
         }
       ]
     },
@@ -333387,6 +334256,16 @@
         }
       ]
     },
+    "wimp-dark-matter-detection-experiments": {
+      "id": "wimp-dark-matter-detection-experiments",
+      "slug": "wimp-dark-matter-detection-experiments",
+      "label": "WIMP暗黒物質の実験的探索",
+      "resolved": true,
+      "kind": "concept",
+      "file": "concepts/wimp-dark-matter-detection-experiments.md",
+      "inbound": [],
+      "outbound": []
+    },
     "worker-driven-tacit-knowledge-capture": {
       "id": "worker-driven-tacit-knowledge-capture",
       "slug": "worker-driven-tacit-knowledge-capture",
@@ -349527,6 +350406,22 @@
     "balanced-scorecard-strategy": [],
     "baryon-acoustic-oscillation-large-scale-structure": [
       {
+        "id": "dark-energy-equation-of-state-observational-probes",
+        "label": "ダークエネルギー状態方程式の観測的制約手法",
+        "resolved": true,
+        "weight": 1,
+        "source_file": "concepts/dark-energy-equation-of-state-observational-probes.md",
+        "mentions": [
+          {
+            "raw_target": "baryon-acoustic-oscillation-large-scale-structure",
+            "label": "baryon-acoustic-oscillation-large-scale-structure",
+            "section": "関連概念",
+            "line": 25,
+            "resolved_via": "slug"
+          }
+        ]
+      },
+      {
         "id": "hubble-constant-tension",
         "label": "ハッブル定数の緊張問題",
         "resolved": true,
@@ -349570,6 +350465,22 @@
             "label": "baryon-acoustic-oscillation-large-scale-structure",
             "section": "関連概念",
             "line": 23,
+            "resolved_via": "slug"
+          }
+        ]
+      },
+      {
+        "id": "hierarchical-dark-matter-halo-structure-formation",
+        "label": "階層的構造形成とダークマターハローの統計",
+        "resolved": true,
+        "weight": 1,
+        "source_file": "concepts/hierarchical-dark-matter-halo-structure-formation.md",
+        "mentions": [
+          {
+            "raw_target": "baryon-acoustic-oscillation-large-scale-structure",
+            "label": "baryon-acoustic-oscillation-large-scale-structure",
+            "section": "関連概念",
+            "line": 31,
             "resolved_via": "slug"
           }
         ]
@@ -354359,6 +355270,22 @@
     ],
     "cmb-precision-cosmology": [
       {
+        "id": "dark-energy-equation-of-state-observational-probes",
+        "label": "ダークエネルギー状態方程式の観測的制約手法",
+        "resolved": true,
+        "weight": 1,
+        "source_file": "concepts/dark-energy-equation-of-state-observational-probes.md",
+        "mentions": [
+          {
+            "raw_target": "cmb-precision-cosmology",
+            "label": "cmb-precision-cosmology",
+            "section": "関連概念",
+            "line": 25,
+            "resolved_via": "slug"
+          }
+        ]
+      },
+      {
         "id": "hubble-constant-tension",
         "label": "ハッブル定数の緊張問題",
         "resolved": true,
@@ -354418,6 +355345,22 @@
             "label": "cmb-precision-cosmology",
             "section": "関連概念",
             "line": 23,
+            "resolved_via": "slug"
+          }
+        ]
+      },
+      {
+        "id": "hierarchical-dark-matter-halo-structure-formation",
+        "label": "階層的構造形成とダークマターハローの統計",
+        "resolved": true,
+        "weight": 1,
+        "source_file": "concepts/hierarchical-dark-matter-halo-structure-formation.md",
+        "mentions": [
+          {
+            "raw_target": "cmb-precision-cosmology",
+            "label": "cmb-precision-cosmology",
+            "section": "関連概念",
+            "line": 31,
             "resolved_via": "slug"
           }
         ]
@@ -360998,15 +361941,63 @@
             "resolved_via": "slug"
           }
         ]
+      },
+      {
+        "id": "string-landscape-and-swampland-conjecture",
+        "label": "超弦理論のランドスケープとスワンプランド予想",
+        "resolved": true,
+        "weight": 1,
+        "source_file": "concepts/string-landscape-and-swampland-conjecture.md",
+        "mentions": [
+          {
+            "raw_target": "cosmic-inflation",
+            "label": "cosmic-inflation",
+            "section": "関連概念",
+            "line": 25,
+            "resolved_via": "slug"
+          }
+        ]
       }
     ],
     "cosmological-constant-dark-energy-acceleration": [
+      {
+        "id": "dark-energy-equation-of-state-observational-probes",
+        "label": "ダークエネルギー状態方程式の観測的制約手法",
+        "resolved": true,
+        "weight": 1,
+        "source_file": "concepts/dark-energy-equation-of-state-observational-probes.md",
+        "mentions": [
+          {
+            "raw_target": "cosmological-constant-dark-energy-acceleration",
+            "label": "cosmological-constant-dark-energy-acceleration",
+            "section": "関連概念",
+            "line": 25,
+            "resolved_via": "slug"
+          }
+        ]
+      },
       {
         "id": "hubble-constant-tension",
         "label": "ハッブル定数の緊張問題",
         "resolved": true,
         "weight": 1,
         "source_file": "concepts/hubble-constant-tension.md",
+        "mentions": [
+          {
+            "raw_target": "cosmological-constant-dark-energy-acceleration",
+            "label": "cosmological-constant-dark-energy-acceleration",
+            "section": "関連概念",
+            "line": 27,
+            "resolved_via": "slug"
+          }
+        ]
+      },
+      {
+        "id": "modified-gravity-dark-energy-alternative",
+        "label": "修正重力によるダークエネルギーの代替説明",
+        "resolved": true,
+        "weight": 1,
+        "source_file": "concepts/modified-gravity-dark-energy-alternative.md",
         "mentions": [
           {
             "raw_target": "cosmological-constant-dark-energy-acceleration",
@@ -361055,9 +362046,74 @@
             "resolved_via": "slug"
           }
         ]
+      },
+      {
+        "id": "string-landscape-and-swampland-conjecture",
+        "label": "超弦理論のランドスケープとスワンプランド予想",
+        "resolved": true,
+        "weight": 1,
+        "source_file": "concepts/string-landscape-and-swampland-conjecture.md",
+        "mentions": [
+          {
+            "raw_target": "cosmological-constant-dark-energy-acceleration",
+            "label": "cosmological-constant-dark-energy-acceleration",
+            "section": "関連概念",
+            "line": 25,
+            "resolved_via": "slug"
+          }
+        ]
       }
     ],
-    "cosmological-constant-problem": [],
+    "cosmological-constant-problem": [
+      {
+        "id": "dark-energy-equation-of-state-observational-probes",
+        "label": "ダークエネルギー状態方程式の観測的制約手法",
+        "resolved": true,
+        "weight": 1,
+        "source_file": "concepts/dark-energy-equation-of-state-observational-probes.md",
+        "mentions": [
+          {
+            "raw_target": "cosmological-constant-problem",
+            "label": "cosmological-constant-problem",
+            "section": "関連概念",
+            "line": 25,
+            "resolved_via": "slug"
+          }
+        ]
+      },
+      {
+        "id": "modified-gravity-dark-energy-alternative",
+        "label": "修正重力によるダークエネルギーの代替説明",
+        "resolved": true,
+        "weight": 1,
+        "source_file": "concepts/modified-gravity-dark-energy-alternative.md",
+        "mentions": [
+          {
+            "raw_target": "cosmological-constant-problem",
+            "label": "cosmological-constant-problem",
+            "section": "関連概念",
+            "line": 27,
+            "resolved_via": "slug"
+          }
+        ]
+      },
+      {
+        "id": "string-landscape-and-swampland-conjecture",
+        "label": "超弦理論のランドスケープとスワンプランド予想",
+        "resolved": true,
+        "weight": 1,
+        "source_file": "concepts/string-landscape-and-swampland-conjecture.md",
+        "mentions": [
+          {
+            "raw_target": "cosmological-constant-problem",
+            "label": "cosmological-constant-problem",
+            "section": "関連概念",
+            "line": 25,
+            "resolved_via": "slug"
+          }
+        ]
+      }
+    ],
     "cost-collapse-of-cognitive-effort-and-capacity-preservation-design": [
       {
         "id": "external-center-absorption-of-meaning-autonomy",
@@ -414384,6 +415440,7 @@
         ]
       }
     ],
+    "dark-energy-equation-of-state-observational-probes": [],
     "dark-personality-traits-in-management": [],
     "data-and-analytics-journey": [],
     "data-augmentation": [],
@@ -424064,7 +425121,24 @@
     "fMRI-data-analysis": [],
     "face-saving-resistance-and-mutual-respect-coconstruction": [],
     "fair-use-in-ai-training": [],
-    "false-vacuum-decay": [],
+    "false-vacuum-decay": [
+      {
+        "id": "string-landscape-and-swampland-conjecture",
+        "label": "超弦理論のランドスケープとスワンプランド予想",
+        "resolved": true,
+        "weight": 1,
+        "source_file": "concepts/string-landscape-and-swampland-conjecture.md",
+        "mentions": [
+          {
+            "raw_target": "false-vacuum-decay",
+            "label": "false-vacuum-decay",
+            "section": "関連概念",
+            "line": 25,
+            "resolved_via": "slug"
+          }
+        ]
+      }
+    ],
     "federated-governance-model": [
       {
         "id": "scaling-law-organizational-analogy",
@@ -427712,6 +428786,24 @@
         ]
       }
     ],
+    "hierarchical-dark-matter-halo-structure-formation": [
+      {
+        "id": "small-scale-challenges-to-lcdm-paradigm",
+        "label": "ΛCDMモデルの小スケール問題",
+        "resolved": true,
+        "weight": 1,
+        "source_file": "concepts/small-scale-challenges-to-lcdm-paradigm.md",
+        "mentions": [
+          {
+            "raw_target": "hierarchical-dark-matter-halo-structure-formation",
+            "label": "hierarchical-dark-matter-halo-structure-formation",
+            "section": "関連概念",
+            "line": 26,
+            "resolved_via": "slug"
+          }
+        ]
+      }
+    ],
     "hierarchical-decomposition-under-information-limits": [
       {
         "id": "front-loaded-cost-and-operational-gain-offset",
@@ -428058,7 +429150,24 @@
         ]
       }
     ],
-    "hubble-constant-tension": [],
+    "hubble-constant-tension": [
+      {
+        "id": "dark-energy-equation-of-state-observational-probes",
+        "label": "ダークエネルギー状態方程式の観測的制約手法",
+        "resolved": true,
+        "weight": 1,
+        "source_file": "concepts/dark-energy-equation-of-state-observational-probes.md",
+        "mentions": [
+          {
+            "raw_target": "hubble-constant-tension",
+            "label": "hubble-constant-tension",
+            "section": "関連概念",
+            "line": 25,
+            "resolved_via": "slug"
+          }
+        ]
+      }
+    ],
     "human-ai-advice-taking-behavior": [
       {
         "id": "default-reliance-and-trust-behavior-decoupling",
@@ -437506,7 +438615,40 @@
       }
     ],
     "microscopic-dynamical-intelligence-emergence": [],
-    "missing-satellites-problem": [],
+    "missing-satellites-problem": [
+      {
+        "id": "small-scale-challenges-to-lcdm-paradigm",
+        "label": "ΛCDMモデルの小スケール問題",
+        "resolved": true,
+        "weight": 1,
+        "source_file": "concepts/small-scale-challenges-to-lcdm-paradigm.md",
+        "mentions": [
+          {
+            "raw_target": "missing-satellites-problem",
+            "label": "missing-satellites-problem",
+            "section": "関連概念",
+            "line": 26,
+            "resolved_via": "slug"
+          }
+        ]
+      },
+      {
+        "id": "hierarchical-dark-matter-halo-structure-formation",
+        "label": "階層的構造形成とダークマターハローの統計",
+        "resolved": true,
+        "weight": 1,
+        "source_file": "concepts/hierarchical-dark-matter-halo-structure-formation.md",
+        "mentions": [
+          {
+            "raw_target": "missing-satellites-problem",
+            "label": "missing-satellites-problem",
+            "section": "関連概念",
+            "line": 31,
+            "resolved_via": "slug"
+          }
+        ]
+      }
+    ],
     "mixed-initiative-orchestration": [
       {
         "id": "agentic-era-task-decomposition",
@@ -437753,6 +438895,24 @@
             "label": "mne-multiple-embeddedness",
             "section": "関連概念",
             "line": 29,
+            "resolved_via": "slug"
+          }
+        ]
+      }
+    ],
+    "modified-gravity-dark-energy-alternative": [
+      {
+        "id": "dark-energy-equation-of-state-observational-probes",
+        "label": "ダークエネルギー状態方程式の観測的制約手法",
+        "resolved": true,
+        "weight": 1,
+        "source_file": "concepts/dark-energy-equation-of-state-observational-probes.md",
+        "mentions": [
+          {
+            "raw_target": "modified-gravity-dark-energy-alternative",
+            "label": "modified-gravity-dark-energy-alternative",
+            "section": "関連概念",
+            "line": 25,
             "resolved_via": "slug"
           }
         ]
@@ -440152,6 +441312,22 @@
     "neuroscience_and_mental_health": [],
     "nfw-dark-matter-halo-profile": [
       {
+        "id": "small-scale-challenges-to-lcdm-paradigm",
+        "label": "ΛCDMモデルの小スケール問題",
+        "resolved": true,
+        "weight": 1,
+        "source_file": "concepts/small-scale-challenges-to-lcdm-paradigm.md",
+        "mentions": [
+          {
+            "raw_target": "nfw-dark-matter-halo-profile",
+            "label": "nfw-dark-matter-halo-profile",
+            "section": "関連概念",
+            "line": 26,
+            "resolved_via": "slug"
+          }
+        ]
+      },
+      {
         "id": "missing-satellites-problem",
         "label": "衛星銀河欠損問題",
         "resolved": true,
@@ -440163,6 +441339,22 @@
             "label": "nfw-dark-matter-halo-profile",
             "section": "関連概念",
             "line": 25,
+            "resolved_via": "slug"
+          }
+        ]
+      },
+      {
+        "id": "hierarchical-dark-matter-halo-structure-formation",
+        "label": "階層的構造形成とダークマターハローの統計",
+        "resolved": true,
+        "weight": 1,
+        "source_file": "concepts/hierarchical-dark-matter-halo-structure-formation.md",
+        "mentions": [
+          {
+            "raw_target": "nfw-dark-matter-halo-profile",
+            "label": "nfw-dark-matter-halo-profile",
+            "section": "関連概念",
+            "line": 31,
             "resolved_via": "slug"
           }
         ]
@@ -444098,6 +445290,7 @@
     "qualitative-content-analysis": [],
     "qualitative-spatial-reasoning-framework": [],
     "quality-4-0": [],
+    "quantum-origin-of-cosmological-perturbations": [],
     "queering-robotics-ethics": [],
     "queering-sex-robots": [],
     "racial-disparities-incarceration": [],
@@ -447639,6 +448832,7 @@
       }
     ],
     "small-group-dynamics": [],
+    "small-scale-challenges-to-lcdm-paradigm": [],
     "smart-curricula": [],
     "smart-healthcare-ai-systems": [],
     "smart-tourism": [],
@@ -449241,6 +450435,7 @@
         ]
       }
     ],
+    "string-landscape-and-swampland-conjecture": [],
     "structural-ai-framework": [
       {
         "id": "structural-position-over-node-attributes-in-network-flow",
@@ -454474,6 +455669,7 @@
     "voice-ai-low-resource-healthcare": [],
     "voice-based-ai-clinical-decision-support": [],
     "volitional-motion-theory": [],
+    "wimp-dark-matter-detection-experiments": [],
     "worker-driven-tacit-knowledge-capture": [
       {
         "id": "vanishing-carrier-tacit-knowledge-preservation",

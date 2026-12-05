@@ -601,6 +601,11 @@
     "Organic Search": 1
    },
    "pv": 1,
+   "sc": {
+    "clicks": 0,
+    "impressions": 0,
+    "position": 0
+   },
    "sessions": 1,
    "users": 1
   },
@@ -612,6 +617,15 @@
    "pv": 9,
    "sessions": 5,
    "users": 5
+  },
+  "2026-12-01": {
+   "channels": {
+    "Organic Search": 9,
+    "Unassigned": 1
+   },
+   "pv": 10,
+   "sessions": 9,
+   "users": 8
   }
  },
  "sitemaps": [
@@ -642,16 +656,20 @@
    8
   ],
   [
-   "/graph/",
-   4
+   "/researcher/concepts/ecological-resilience-and-stability/",
+   5
   ],
   [
-   "/researcher/concepts/ecological-resilience-and-stability/",
+   "/graph/",
    4
   ],
   [
    "/researcher/concepts/nisq-quantum-computing/",
    4
+  ],
+  [
+   "/researcher/concepts/mne-internationalization-process/",
+   3
   ],
   [
    "/researcher/concepts/absorptive-capacity/",
@@ -660,11 +678,7 @@
   [
    "/researcher/concepts/cultural-dimensions-framework/",
    2
-  ],
-  [
-   "/researcher/concepts/feedback-loops-system-dynamics/",
-   2
   ]
  ],
- "updated": "2026-12-01T06:40:09"
+ "updated": "2026-12-02T06:39:29"
 }

@@ -51,3 +51,25 @@ Albert Einstein は1917年の論文で、一般相対性理論の枠組みに宇
   **ファイルパス**: `raw/papers/cosmology_astrophysics/type-ia-supernova-discoveries-at-z-1-from-the-hubble-space-telescope-evidence-fo.md`
 * **タイトル**: A phantom menace? Cosmological consequences of a dark energy component with super-negative equation of state (2002)
   **ファイルパス**: `raw/papers/cosmology_astrophysics/a-phantom-menace-cosmological-consequences-of-a-dark-energy-component-with-super.md`
+
+## 追加ソース（2026-12-06）
+
+* **タイトル**: THEHUBBLE SPACE TELESCOPECLUSTER SUPERNOVA SURVEY. V. IMPROVING THE DARK-ENERGY CONSTRAINTS ABOVEz> 1 AND BUILDING AN EARLY-TYPE-HOSTED SUPERNOVA SAMPLE (2012)
+  **ファイルパス**: `raw/papers/cosmology_astrophysics/thehubble-space-telescopecluster-supernova-survey-v-improving-the-dark-energy-co.md`
+* **タイトル**: The Dark Energy Survey: Cosmology Results with ∼1500 New High-redshift Type Ia Supernovae Using the Full 5 yr Data Set (2024)
+  **ファイルパス**: `raw/papers/cosmology_astrophysics/the-dark-energy-survey-cosmology-results-with-1500-new-high-redshift-type-ia-sup.md`
+* **タイトル**: Dark Energy and the Accelerating Universe (2008)
+  **ファイルパス**: `raw/papers/cosmology_astrophysics/dark-energy-and-the-accelerating-universe.md`
+* **タイトル**: Improved cosmological constraints from a joint analysis of the SDSS-II and SNLS supernova samples (2014)
+  **ファイルパス**: `raw/papers/cosmology_astrophysics/improved-cosmological-constraints-from-a-joint-analysis-of-the-sdss-ii-and-snls-.md`
+* **タイトル**: The Pantheon+ Analysis: Cosmological Constraints (2022)
+  **ファイルパス**: `raw/papers/cosmology_astrophysics/the-pantheon-analysis-cosmological-constraints.md`
+
+## 追加ソース（2026-12-06）
+
+* **タイトル**: NewHubble Space TelescopeDiscoveries of Type Ia Supernovae atz≥ 1: Narrowing Constraints on the Early Behavior of Dark Energy (2007)
+  **ファイルパス**: `raw/papers/cosmology_astrophysics/newhubble-space-telescopediscoveries-of-type-ia-supernovae-atz-1-narrowing-const.md`
+* **タイトル**: Cosmological Results from High‐zSupernovae (2003)
+  **ファイルパス**: `raw/papers/cosmology_astrophysics/cosmological-results-from-highzsupernovae.md`
+* **タイトル**: Observational probes of cosmic acceleration (2013)
+  **ファイルパス**: `raw/papers/cosmology_astrophysics/observational-probes-of-cosmic-acceleration.md`

@@ -48,3 +48,14 @@ Guth は、これらの問題は、初期宇宙がある相転移に関して臨
   **ファイルパス**: `raw/papers/cosmology_astrophysics/fluctuations-in-the-new-inflationary-universe.md`
 * **タイトル**: Spontaneous creation of almost scale-free density perturbations in an inflationary universe (1983)
   **ファイルパス**: `raw/papers/cosmology_astrophysics/spontaneous-creation-of-almost-scale-free-density-perturbations-in-an-inflationa.md`
+
+## 追加ソース（2026-12-06）
+
+* **タイトル**: The Simons Observatory: science goals and forecasts (2019)
+  **ファイルパス**: `raw/papers/cosmology_astrophysics/the-simons-observatory-science-goals-and-forecasts.md`
+* **タイトル**: Detection of B -Mode Polarization at Degree Angular Scales by BICEP2 (2014)
+  **ファイルパス**: `raw/papers/cosmology_astrophysics/detection-of-b--mode-polarization-at-degree-angular-scales-by-bicep2.md`
+* **タイトル**: Planck 2013 results. XXII. Constraints on inflation (2014)
+  **ファイルパス**: `raw/papers/cosmology_astrophysics/planck-2013-results-xxii-constraints-on-inflation.md`
+* **タイトル**: Improved Constraints on Primordial Gravitational Waves using Planck, WMAP, and BICEP/ Keck Observations through the 2018 Observing Season (2021)
+  **ファイルパス**: `raw/papers/cosmology_astrophysics/improved-constraints-on-primordial-gravitational-waves-using-planck-wmap-and-bic.md`

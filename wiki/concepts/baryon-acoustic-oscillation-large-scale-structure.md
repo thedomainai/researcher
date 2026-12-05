@@ -49,3 +49,13 @@ Alam et al.（2021）はSDSS、SDSS-II、BOSS、eBOSSにわたる20年間の分�
 
 * **タイトル**: Detection of the Baryon Acoustic Peak in the Large‐Scale Correlation Function of SDSS Luminous Red Galaxies (2005)
   **ファイルパス**: `raw/papers/cosmology_astrophysics/detection-of-the-baryon-acoustic-peak-in-the-largescale-correlation-function-of-.md`
+
+## 追加ソース（2026-12-06）
+
+* **タイトル**: The clustering of the SDSS DR7 main Galaxy sample – I. A 4 per cent distance measure at z = 0.15 (2015)
+  **ファイルパス**: `raw/papers/cosmology_astrophysics/the-clustering-of-the-sdss-dr7-main-galaxy-sample-i-a-4-per-cent-distance-measur.md`
+
+## 追加ソース（2026-12-06）
+
+* **タイトル**: Cosmological constraints from the SDSS luminous red galaxies (2006)
+  **ファイルパス**: `raw/papers/cosmology_astrophysics/cosmological-constraints-from-the-sdss-luminous-red-galaxies.md`

@@ -62,3 +62,17 @@ CMBの発見は Penzias と Wilson（1965）による。彼らはホーン型ア
   **ファイルパス**: `raw/papers/cosmology_astrophysics/nine-year-wilkinson-microwave-anisotropy-probe-wmap-observations-cosmological-pa.md`
 * **タイトル**: Theory of cosmological perturbations (1992)
   **ファイルパス**: `raw/papers/cosmology_astrophysics/theory-of-cosmological-perturbations.md`
+
+## 追加ソース（2026-12-06）
+
+* **タイトル**: The Cosmic Microwave Background Spectrum from the FullCOBEFIRAS Data Set (1996)
+  **ファイルパス**: `raw/papers/cosmology_astrophysics/the-cosmic-microwave-background-spectrum-from-the-fullcobefiras-data-set.md`
+* **タイトル**: Planck2013 results. I. Overview of products and scientific results (2014)
+  **ファイルパス**: `raw/papers/cosmology_astrophysics/planck2013-results-i-overview-of-products-and-scientific-results.md`
+
+## 追加ソース（2026-12-06）
+
+* **タイトル**: THE TEMPERATURE OF THE COSMIC MICROWAVE BACKGROUND (2009)
+  **ファイルパス**: `raw/papers/cosmology_astrophysics/the-temperature-of-the-cosmic-microwave-background.md`
+* **タイトル**: Planck 2018 results: V. CMB power spectra and likelihoods (2020)
+  **ファイルパス**: `raw/papers/cosmology_astrophysics/planck-2018-results-v-cmb-power-spectra-and-likelihoods.md`

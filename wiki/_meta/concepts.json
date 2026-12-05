@@ -27820,5 +27820,164 @@
     ],
     "domain": "cosmology_astrophysics",
     "compiled_at": "2026-12-02"
+  },
+  {
+    "slug": "hierarchical-dark-matter-halo-structure-formation",
+    "title_ja": "階層的構造形成とダークマターハローの統計",
+    "title_en": "Hierarchical Structure Formation and Dark Matter Halo Statistics",
+    "description": "重力による階層的クラスタリングが示すダークマターハローの質量関数・サブ構造・非線形パワースペクトルの普遍的ふるまいと、それを弱い重力レンズで検証する観測的制約。",
+    "mechanisms": [
+      "重力的階層クラスタリング",
+      "楕円形崩壊による閾値変化",
+      "ハローモデルによる非線形パワースペクトル記述"
+    ],
+    "related_sources": [
+      4,
+      9,
+      14,
+      17,
+      18,
+      19
+    ],
+    "source_files": [
+      "raw/papers/cosmology_astrophysics/dark-energy-survey-year-3-results-cosmology-from-cosmic-shear-and-robustness-to-.md",
+      "raw/papers/cosmology_astrophysics/large-scale-structure-of-the-universe-and-cosmological-perturbation-theory.md",
+      "raw/papers/cosmology_astrophysics/stable-clustering-the-halo-model-and-non-linear-cosmological-power-spectra.md",
+      "raw/papers/cosmology_astrophysics/the-aquarius-project-the-subhaloes-of-galactic-haloes.md",
+      "raw/papers/cosmology_astrophysics/toward-a-halo-mass-function-for-precision-cosmology-the-limits-of-universality.md",
+      "raw/papers/cosmology_astrophysics/ellipsoidal-collapse-and-an-improved-model-for-the-number-and-spatial-distributi.md"
+    ],
+    "domain": "cosmology_astrophysics",
+    "compiled_at": "2026-12-06"
+  },
+  {
+    "slug": "modified-gravity-dark-energy-alternative",
+    "title_ja": "修正重力によるダークエネルギーの代替説明",
+    "title_en": "Modified Gravity as an Alternative to Dark Energy",
+    "description": "f(R)重力や余剰次元ブレーン模型など一般相対論を大スケールで修正することで、暗黒エネルギーを仮定せずに宇宙加速膨張を説明する理論的枠組み。",
+    "mechanisms": [
+      "重力作用の高次曲率修正",
+      "余剰次元へのブレーン局在重力",
+      "スカラー曲率依存の有効宇宙項"
+    ],
+    "related_sources": [
+      5,
+      6,
+      10
+    ],
+    "source_files": [
+      "raw/papers/cosmology_astrophysics/4d-gravity-on-a-brane-in-5d-minkowski-space.md",
+      "raw/papers/cosmology_astrophysics/introduction-to-modified-gravity-and-gravitational-alternative-for-dark-energy.md",
+      "raw/papers/cosmology_astrophysics/is-cosmic-speed-up-due-to-new-gravitational-physics.md"
+    ],
+    "domain": "cosmology_astrophysics",
+    "compiled_at": "2026-12-06"
+  },
+  {
+    "slug": "quantum-origin-of-cosmological-perturbations",
+    "title_ja": "宇宙論的ゆらぎの量子的起源",
+    "title_en": "Quantum Origin of Cosmological Density Perturbations",
+    "description": "初期宇宙の量子的ゆらぎがホライズンを超えて古典的密度揺らぎへ転化し、後の大規模構造形成の種となるという原理的機構。",
+    "mechanisms": [
+      "量子ゆらぎの古典化",
+      "ホライズン交差によるゆらぎの凍結",
+      "指数的拡大による微小ゆらぎの巨視化"
+    ],
+    "related_sources": [
+      1
+    ],
+    "source_files": [
+      "raw/papers/cosmology_astrophysics/quantum-fluctuations-and-a-nonsingular-universe.md"
+    ],
+    "domain": "cosmology_astrophysics",
+    "compiled_at": "2026-12-06"
+  },
+  {
+    "slug": "small-scale-challenges-to-lcdm-paradigm",
+    "title_ja": "ΛCDMモデルの小スケール問題",
+    "title_en": "Small-Scale Challenges to the ΛCDM Paradigm",
+    "description": "ダークマターハローの密度プロファイルや矮小衛星銀河の個数など小スケールでの観測がΛCDMの素朴な予測と系統的に不一致を示す現象群。",
+    "mechanisms": [
+      "ダークマターハロー密度カスプ",
+      "バリオンフィードバック",
+      "サブハロー個数カウント"
+    ],
+    "related_sources": [
+      7
+    ],
+    "source_files": [
+      "raw/papers/cosmology_astrophysics/small-scale-challenges-to-the-λ-cdm-paradigm.md"
+    ],
+    "domain": "cosmology_astrophysics",
+    "compiled_at": "2026-12-06"
+  },
+  {
+    "slug": "wimp-dark-matter-detection-experiments",
+    "title_ja": "WIMP暗黒物質の実験的探索",
+    "title_en": "Experimental Detection of WIMP Dark Matter",
+    "description": "地下検出器での原子核反跳観測と銀河系天体からのガンマ線観測という直接・間接の両手法で、弱い相互作用を持つ重い粒子(WIMP)に対する散乱断面積・湮滅断面積の実験的上限を更新し続ける探索プログラム",
+    "mechanisms": [
+      "弾性散乱による反跳検出",
+      "湮滅生成物の間接探索",
+      "超低バックグラウンド下の統計的排除"
+    ],
+    "related_sources": [
+      1,
+      2,
+      18
+    ],
+    "source_files": [
+      "raw/papers/cosmology_astrophysics/dark-matter-results-from-225-live-days-of-xenon100-data.md",
+      "raw/papers/cosmology_astrophysics/searching-for-dark-matter-annihilation-from-milky-way-dwarf-spheroidal-galaxies-.md",
+      "raw/papers/cosmology_astrophysics/first-dark-matter-search-results-from-the-lux-zeplin-lz-experiment.md"
+    ],
+    "domain": "cosmology_astrophysics",
+    "compiled_at": "2026-12-06"
+  },
+  {
+    "slug": "dark-energy-equation-of-state-observational-probes",
+    "title_ja": "ダークエネルギー状態方程式の観測的制約手法",
+    "title_en": "Observational Probes of the Dark Energy Equation of State",
+    "description": "幾何学的診断量・宇宙年代学・銀河団ガス物理・広域サーベイなど独立した複数の観測手法により、宇宙の加速膨張を担うダークエネルギーの状態方程式をモデル非依存に制約する",
+    "mechanisms": [
+      "スケール因子の高次時間微分による幾何学的診断",
+      "構造形成成長率と距離測度の結合制約",
+      "銀河年代からの膨張史の直接測定"
+    ],
+    "related_sources": [
+      4,
+      15,
+      16,
+      17
+    ],
+    "source_files": [
+      "raw/papers/cosmology_astrophysics/statefindera-new-geometrical-diagnostic-of-dark-energy.md",
+      "raw/papers/cosmology_astrophysics/cosmological-parameters-from-observations-of-galaxy-clusters.md",
+      "raw/papers/cosmology_astrophysics/cosmic-chronometers-constraining-the-equation-of-state-of-dark-energy-i-hz-measu.md",
+      "raw/papers/cosmology_astrophysics/euclid-i-overview-of-the-euclid-mission.md"
+    ],
+    "domain": "cosmology_astrophysics",
+    "compiled_at": "2026-12-06"
+  },
+  {
+    "slug": "string-landscape-and-swampland-conjecture",
+    "title_ja": "超弦理論のランドスケープとスワンプランド予想",
+    "title_en": "String Landscape and the Swampland Conjecture",
+    "description": "超弦理論が許す真空の多様性(ランドスケープ)と、見かけ上一貫していても量子重力と矛盾する有効場理論の集合(スワンプランド)の境界を、フラックス量子化による宇宙定数の動的中和機構を通じて特徴づける",
+    "mechanisms": [
+      "フラックス量子化による真空選択と離散化",
+      "アンソロピック選択による微調整の解消",
+      "量子重力整合性による有効理論の制約"
+    ],
+    "related_sources": [
+      6,
+      11
+    ],
+    "source_files": [
+      "raw/papers/cosmology_astrophysics/quantization-of-four-form-fluxes-and-dynamical-neutralization-of-the-cosmologica.md",
+      "raw/papers/cosmology_astrophysics/the-string-landscape-and-the-swampland.md"
+    ],
+    "domain": "cosmology_astrophysics",
+    "compiled_at": "2026-12-06"
   }
 ]
